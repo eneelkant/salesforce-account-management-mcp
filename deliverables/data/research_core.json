@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "project": "Paradigm\u00b0 Enterprise SEO Competitor & Content Strategy",
+    "company": "66degrees",
+    "product": "Paradigm\u00b0",
+    "market": "United States / English",
+    "retrieved_date": "2026-12-03",
+    "timezone_note": "Asia/Calcutta for user reporting; machine UTC",
+    "ubersuggest_status": "NOT AVAILABLE \u2014 cursor-origin MCP authentication declined by user; Ubersuggest project tools not accessible in this environment",
+    "gsc_ga4_status": "NOT CONNECTED",
+    "primary_authority_source": "Ahrefs Website Authority Checker (free)",
+    "secondary_organic_source": "HypeStat (often SEMrush-sourced; freshness varies)",
+    "keyword_sources": [
+      "Solorai Google Ads Keyword Planner analysis (Oct 2025\u2013Sep 2026)",
+      "KWS Trends (Semrush+Trends estimates)",
+      "Google autocomplete (intent only)"
+    ]
+  },
+  "paradigm_live_positioning": {
+    "umbrella": "Paradigm\u00b0 \u2014 Agentic Delivery Platform",
+    "products_on_live_hub": [
+      {
+        "name": "Paradigm\u00b0 Data",
+        "focus": "AI-ready data foundation / data modernization"
+      },
+      {
+        "name": "Paradigm\u00b0OS",
+        "focus": "Agentic operating system for enterprise AI workflows; Gemini Enterprise for Industries"
+      },
+      {
+        "name": "Paradigm\u00b0 Legacy",
+        "focus": "Mainframe and core-system modernization to Google Cloud"
+      }
+    ],
+    "also_referenced_on_site": [
+      "Paradigm\u00b0 Analytics (on analytics modernization offering page)",
+      "Prism\u00b0 Data naming conflict on data modernization page (CMS quality issue)"
+    ],
+    "pr_llms_workstreams": [
+      "Data",
+      "Mainframe",
+      "Infrastructure",
+      "Analytics"
+    ],
+    "positioning_rule": "Use live website as source of truth; treat PR four-workstream list as supporting capability narrative, not alternate product taxonomy",
+    "differentiation": [
+      "AI-native delivery platform (not generic chatbot SaaS)",
+      "Forward-deployed engineers + Delivery Agents",
+      "Google Cloud Diamond / Partner of the Year credentials",
+      "Modernization gap \u2192 agentic enterprise sequencing"
+    ]
+  },
+  "ahrefs_authority": {
+    "retrieved": "2026-12-03",
+    "source": "https://ahrefs.com/website-authority-checker/",
+    "metric_definitions": {
+      "DR": "Ahrefs Domain Rating 0-100 based on referring domain quantity/quality; NOT Google ranking authority; NOT Moz DA",
+      "backlinks": "Rounded total backlinks shown on free checker",
+      "referring_domains": "Rounded unique linking websites (Ahrefs 'Linking websites')",
+      "dofollow_pct": "Share of dofollow links among shown backlinks / referring domains"
+    },
+    "domains": {
+      "66degrees.com": {
+        "DR": 45,
+        "backlinks": "35K",
+        "backlinks_dofollow_pct": 82,
+        "referring_domains": "5.3K",
+        "rd_dofollow_pct": 76
+      },
+      "quantiphi.com": {
+        "DR": 70,
+        "backlinks": "21K",
+        "backlinks_dofollow_pct": 65,
+        "referring_domains": "2.5K",
+        "rd_dofollow_pct": 51
+      },
+      "egen.ai": {
+        "DR": 63,
+        "backlinks": "26K",
+        "backlinks_dofollow_pct": 63,
+        "referring_domains": "4.9K",
+        "rd_dofollow_pct": 77
+      },
+      "onixnet.com": {
+        "DR": 55,
+        "backlinks": "11K",
+        "backlinks_dofollow_pct": 44,
+        "referring_domains": "2.5K",
+        "rd_dofollow_pct": 50
+      },
+      "sada.com": {
+        "DR": 63,
+        "backlinks": "14K",
+        "backlinks_dofollow_pct": 61,
+        "referring_domains": "3.7K",
+        "rd_dofollow_pct": 70
+      },
+      "searce.com": {
+        "DR": 52,
+        "backlinks": "10.0K",
+        "backlinks_dofollow_pct": 54,
+        "referring_domains": "2.7K",
+        "rd_dofollow_pct": 53
+      },
+      "datatonic.com": {
+        "DR": 56,
+        "backlinks": "7.5K",
+        "backlinks_dofollow_pct": 47,
+        "referring_domains": "2.0K",
+        "rd_dofollow_pct": 56
+      },
+      "griddynamics.com": {
+        "DR": 74,
+        "backlinks": "60K",
+        "backlinks_dofollow_pct": 77,
+        "referring_domains": "6.7K",
+        "rd_dofollow_pct": 72
+      },
+      "zencore.dev": {
+        "DR": 28,
+        "backlinks": "2.5K",
+        "backlinks_dofollow_pct": 58,
+        "referring_domains": "1.1K",
+        "rd_dofollow_pct": 43
+      },
+      "slalom.com": {
+        "DR": 77,
+        "backlinks": "731K",
+        "backlinks_dofollow_pct": 93,
+        "referring_domains": "7.7K",
+        "rd_dofollow_pct": 79
+      },
+      "pythian.com": {
+        "DR": 70,
+        "backlinks": "428K",
+        "backlinks_dofollow_pct": 21,
+        "referring_domains": "3.2K",
+        "rd_dofollow_pct": 54
+      },
+      "rackspace.com": {
+        "DR": 86,
+        "backlinks": "6.5M",
+        "backlinks_dofollow_pct": 84,
+        "referring_domains": "29K",
+        "rd_dofollow_pct": 82
+      },
+      "epam.com": {
+        "DR": 80,
+        "backlinks": "564K",
+        "backlinks_dofollow_pct": 79,
+        "referring_domains": "15K",
+        "rd_dofollow_pct": 73
+      },
+      "cognizant.com": {
+        "DR": 83,
+        "backlinks": "833K",
+        "backlinks_dofollow_pct": 75,
+        "referring_domains": "24K",
+        "rd_dofollow_pct": 74
+      },
+      "deloitte.com": {
+        "DR": 92,
+        "backlinks": "25M",
+        "backlinks_dofollow_pct": 95,
+        "referring_domains": "231K",
+        "rd_dofollow_pct": 89
+      },
+      "thoughtworks.com": {
+        "DR": 84,
+        "backlinks": "262K",
+        "backlinks_dofollow_pct": 76,
+        "referring_domains": "19K",
+        "rd_dofollow_pct": 81
+      }
+    },
+    "notes": [
+      "66degrees has more referring domains (5.3K) than several GCP peers with higher DR (e.g. Quantiphi 2.5K) \u2014 suggests link quality/profile composition differs; investigate spam vs editorial mix in Ubersuggest/Ahrefs full",
+      "Organic traffic not available on free Ahrefs checker",
+      "UR locked behind Ahrefs SEO Toolbar"
+    ]
+  },
+  "hypestat_organic": {
+    "note": "HypeStat often mirrors SEMrush organic estimates; many competitor pages are stale. Prefer Ahrefs for authority; treat organic estimates as directional only.",
+    "66degrees.com": {
+      "authority_score": 50,
+      "organic_keywords": 368,
+      "organic_traffic": 1656,
+      "organic_cost": 2018,
+      "referring_domains_hs": 117,
+      "backlinks_hs": 3084,
+      "monthly_visits_hs": 10060,
+      "monthly_visits_semrush": 8566,
+      "monthly_visits_similarweb": 9769,
+      "google_index": 285,
+      "last_updated": "May 2025",
+      "freshness": "stale_approx_1yr",
+      "source": "https://hypestat.com/info/66degrees.com"
+    },
+    "egen.ai": {
+      "authority_score": 51,
+      "organic_keywords": 423,
+      "organic_traffic": 1495,
+      "linking_domains": 66,
+      "freshness": "stale"
+    },
+    "datatonic.com": {
+      "authority_score": 52,
+      "organic_keywords": 753,
+      "organic_traffic": 131,
+      "linking_domains": 95,
+      "freshness": "stale"
+    },
+    "griddynamics.com": {
+      "authority_score": 58,
+      "organic_keywords": 4317,
+      "organic_traffic": 3379,
+      "linking_domains": 791,
+      "freshness": "stale"
+    },
+    "zencore.dev": {
+      "authority_score": 52,
+      "organic_keywords": 101,
+      "organic_traffic": 264,
+      "linking_domains": 40,
+      "freshness": "stale"
+    },
+    "slalom.com": {
+      "authority_score": 63,
+      "organic_keywords": 19805,
+      "organic_traffic": 71808,
+      "linking_domains": 1245,
+      "freshness": "stale"
+    },
+    "rackspace.com": {
+      "authority_score": 74,
+      "organic_keywords": 29691,
+      "organic_traffic": 170599,
+      "linking_domains": 5913,
+      "freshness": "fresh"
+    },
+    "epam.com": {
+      "authority_score": 70,
+      "organic_keywords": 33447,
+      "organic_traffic": 41363,
+      "linking_domains": 2762,
+      "freshness": "stale_apr2025"
+    },
+    "cognizant.com": {
+      "authority_score": 68,
+      "organic_keywords": 36303,
+      "organic_traffic": 186125,
+      "linking_domains": 5590,
+      "freshness": "stale"
+    },
+    "deloitte.com": {
+      "authority_score": 82,
+      "organic_keywords": 210586,
+      "organic_traffic": 504729,
+      "linking_domains": 108706,
+      "freshness": "fresh"
+    },
+    "thoughtworks.com": {
+      "authority_score": 70,
+      "organic_keywords": 12918,
+      "organic_traffic": 25726,
+      "linking_domains": 5776,
+      "freshness": "stale_apr2025"
+    },
+    "quantiphi.com": {
+      "note": "HypeStat page extremely stale (2018); use Ahrefs only",
+      "freshness": "unusable"
+    },
+    "sada.com": {
+      "note": "HypeStat page extremely stale (2020); use Ahrefs only",
+      "freshness": "unusable"
+    },
+    "onixnet.com": {
+      "note": "HypeStat stale 2020; Ahrefs preferred",
+      "freshness": "unusable"
+    },
+    "searce.com": {
+      "note": "HypeStat stale 2020; Ahrefs preferred",
+      "freshness": "unusable"
+    },
+    "pythian.com": {
+      "note": "HypeStat stale 2021; Ahrefs preferred",
+      "freshness": "unusable"
+    }
+  },
+  "keywords_retrieved": [
+    {
+      "keyword": "agentic ai",
+      "us_volume": 90500,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": -0.33,
+      "intent": "informational",
+      "funnel": "awareness",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "ai agents",
+      "us_volume": 49500,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": 0.49,
+      "intent": "informational",
+      "funnel": "awareness",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "gemini enterprise",
+      "us_volume": 22200,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": 29.83,
+      "intent": "commercial",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "ai readiness assessment",
+      "us_volume": 1900,
+      "kd": 44,
+      "cpc": null,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends",
+      "updated": "2026-11-26"
+    },
+    {
+      "keyword": "data migration services",
+      "us_volume": 1600,
+      "kd": 48,
+      "cpc": null,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends",
+      "updated": "2026-11-30"
+    },
+    {
+      "keyword": "data migration consulting services",
+      "us_volume": 480,
+      "kd": 19,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "cloud data migration services",
+      "us_volume": 590,
+      "kd": 51,
+      "intent": "commercial",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "data migration and modernization services",
+      "us_volume": 90,
+      "kd": 15,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "enterprise data migration services",
+      "us_volume": 70,
+      "kd": 11,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "enterprise ai readiness assessment",
+      "us_volume": 40,
+      "kd": 9,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "ai readiness assessment services",
+      "us_volume": 70,
+      "kd": 16,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "ai readiness assessment framework",
+      "us_volume": 110,
+      "kd": 26,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "governance",
+      "source": "KWS Trends related"
+    }
+  ],
+  "keywords_volume_unavailable_require_ubersuggest": [
+    "agentic modernization",
+    "enterprise AI transformation",
+    "enterprise AI platform",
+    "AI agent development",
+    "agentic workflow automation",
+    "AI implementation services",
+    "AI pilot to production",
+    "enterprise AI governance",
+    "forward-deployed engineering",
+    "enterprise data modernization",
+    "AI-ready data",
+    "data engineering services",
+    "Google Cloud data modernization",
+    "BigQuery migration",
+    "data governance",
+    "data quality",
+    "data integration",
+    "mainframe modernization",
+    "legacy application modernization",
+    "application modernization services",
+    "mainframe migration",
+    "legacy code modernization",
+    "AI-assisted code modernization",
+    "technical debt reduction",
+    "infrastructure modernization",
+    "VMware migration",
+    "Google Cloud migration",
+    "GKE migration",
+    "cloud modernization services",
+    "cloud cost optimization",
+    "infrastructure automation",
+    "analytics modernization",
+    "Looker migration",
+    "LookML migration",
+    "business intelligence modernization",
+    "legacy BI migration",
+    "enterprise analytics modernization",
+    "AI governance framework",
+    "AI agent monitoring",
+    "enterprise AI risk management",
+    "human-in-the-loop AI",
+    "AI observability",
+    "AI adoption framework"
+  ]
+}

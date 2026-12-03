@@ -1,0 +1,2932 @@
+{
+  "meta": {
+    "project": "Paradigm\u00b0 Enterprise SEO Competitor & Content Strategy",
+    "company": "66degrees",
+    "product": "Paradigm\u00b0",
+    "market": "United States / English",
+    "retrieved_date": "2026-12-03",
+    "timezone_note": "Asia/Calcutta for user reporting; machine UTC",
+    "ubersuggest_status": "NOT AVAILABLE \u2014 cursor-origin MCP authentication declined by user; Ubersuggest project tools not accessible in this environment",
+    "gsc_ga4_status": "NOT CONNECTED",
+    "primary_authority_source": "Ahrefs Website Authority Checker (free)",
+    "secondary_organic_source": "HypeStat (often SEMrush-sourced; freshness varies)",
+    "keyword_sources": [
+      "Solorai Google Ads Keyword Planner analysis (Oct 2025\u2013Sep 2026)",
+      "KWS Trends (Semrush+Trends estimates)",
+      "Google autocomplete (intent only)"
+    ]
+  },
+  "paradigm_live_positioning": {
+    "umbrella": "Paradigm\u00b0 \u2014 Agentic Delivery Platform",
+    "products_on_live_hub": [
+      {
+        "name": "Paradigm\u00b0 Data",
+        "focus": "AI-ready data foundation / data modernization"
+      },
+      {
+        "name": "Paradigm\u00b0OS",
+        "focus": "Agentic operating system for enterprise AI workflows; Gemini Enterprise for Industries"
+      },
+      {
+        "name": "Paradigm\u00b0 Legacy",
+        "focus": "Mainframe and core-system modernization to Google Cloud"
+      }
+    ],
+    "also_referenced_on_site": [
+      "Paradigm\u00b0 Analytics (on analytics modernization offering page)",
+      "Prism\u00b0 Data naming conflict on data modernization page (CMS quality issue)"
+    ],
+    "pr_llms_workstreams": [
+      "Data",
+      "Mainframe",
+      "Infrastructure",
+      "Analytics"
+    ],
+    "positioning_rule": "Use live website as source of truth; treat PR four-workstream list as supporting capability narrative, not alternate product taxonomy",
+    "differentiation": [
+      "AI-native delivery platform (not generic chatbot SaaS)",
+      "Forward-deployed engineers + Delivery Agents",
+      "Google Cloud Diamond / Partner of the Year credentials",
+      "Modernization gap \u2192 agentic enterprise sequencing"
+    ]
+  },
+  "ahrefs_authority": {
+    "retrieved": "2026-12-03",
+    "source": "https://ahrefs.com/website-authority-checker/",
+    "metric_definitions": {
+      "DR": "Ahrefs Domain Rating 0-100 based on referring domain quantity/quality; NOT Google ranking authority; NOT Moz DA",
+      "backlinks": "Rounded total backlinks shown on free checker",
+      "referring_domains": "Rounded unique linking websites (Ahrefs 'Linking websites')",
+      "dofollow_pct": "Share of dofollow links among shown backlinks / referring domains"
+    },
+    "domains": {
+      "66degrees.com": {
+        "DR": 45,
+        "backlinks": "35K",
+        "backlinks_dofollow_pct": 82,
+        "referring_domains": "5.3K",
+        "rd_dofollow_pct": 76,
+        "backlinks_num": 35000,
+        "referring_domains_num": 5300
+      },
+      "quantiphi.com": {
+        "DR": 70,
+        "backlinks": "21K",
+        "backlinks_dofollow_pct": 65,
+        "referring_domains": "2.5K",
+        "rd_dofollow_pct": 51,
+        "backlinks_num": 21000,
+        "referring_domains_num": 2500
+      },
+      "egen.ai": {
+        "DR": 63,
+        "backlinks": "26K",
+        "backlinks_dofollow_pct": 63,
+        "referring_domains": "4.9K",
+        "rd_dofollow_pct": 77,
+        "backlinks_num": 26000,
+        "referring_domains_num": 4900
+      },
+      "onixnet.com": {
+        "DR": 55,
+        "backlinks": "11K",
+        "backlinks_dofollow_pct": 44,
+        "referring_domains": "2.5K",
+        "rd_dofollow_pct": 50,
+        "backlinks_num": 11000,
+        "referring_domains_num": 2500
+      },
+      "sada.com": {
+        "DR": 63,
+        "backlinks": "14K",
+        "backlinks_dofollow_pct": 61,
+        "referring_domains": "3.7K",
+        "rd_dofollow_pct": 70,
+        "backlinks_num": 14000,
+        "referring_domains_num": 3700
+      },
+      "searce.com": {
+        "DR": 52,
+        "backlinks": "10.0K",
+        "backlinks_dofollow_pct": 54,
+        "referring_domains": "2.7K",
+        "rd_dofollow_pct": 53,
+        "backlinks_num": 10000,
+        "referring_domains_num": 2700
+      },
+      "datatonic.com": {
+        "DR": 56,
+        "backlinks": "7.5K",
+        "backlinks_dofollow_pct": 47,
+        "referring_domains": "2.0K",
+        "rd_dofollow_pct": 56,
+        "backlinks_num": 7500,
+        "referring_domains_num": 2000
+      },
+      "griddynamics.com": {
+        "DR": 74,
+        "backlinks": "60K",
+        "backlinks_dofollow_pct": 77,
+        "referring_domains": "6.7K",
+        "rd_dofollow_pct": 72,
+        "backlinks_num": 60000,
+        "referring_domains_num": 6700
+      },
+      "zencore.dev": {
+        "DR": 28,
+        "backlinks": "2.5K",
+        "backlinks_dofollow_pct": 58,
+        "referring_domains": "1.1K",
+        "rd_dofollow_pct": 43,
+        "backlinks_num": 2500,
+        "referring_domains_num": 1100
+      },
+      "slalom.com": {
+        "DR": 77,
+        "backlinks": "731K",
+        "backlinks_dofollow_pct": 93,
+        "referring_domains": "7.7K",
+        "rd_dofollow_pct": 79,
+        "backlinks_num": 731000,
+        "referring_domains_num": 7700
+      },
+      "pythian.com": {
+        "DR": 70,
+        "backlinks": "428K",
+        "backlinks_dofollow_pct": 21,
+        "referring_domains": "3.2K",
+        "rd_dofollow_pct": 54,
+        "backlinks_num": 428000,
+        "referring_domains_num": 3200
+      },
+      "rackspace.com": {
+        "DR": 86,
+        "backlinks": "6.5M",
+        "backlinks_dofollow_pct": 84,
+        "referring_domains": "29K",
+        "rd_dofollow_pct": 82,
+        "backlinks_num": 6500000,
+        "referring_domains_num": 29000
+      },
+      "epam.com": {
+        "DR": 80,
+        "backlinks": "564K",
+        "backlinks_dofollow_pct": 79,
+        "referring_domains": "15K",
+        "rd_dofollow_pct": 73,
+        "backlinks_num": 564000,
+        "referring_domains_num": 15000
+      },
+      "cognizant.com": {
+        "DR": 83,
+        "backlinks": "833K",
+        "backlinks_dofollow_pct": 75,
+        "referring_domains": "24K",
+        "rd_dofollow_pct": 74,
+        "backlinks_num": 833000,
+        "referring_domains_num": 24000
+      },
+      "deloitte.com": {
+        "DR": 92,
+        "backlinks": "25M",
+        "backlinks_dofollow_pct": 95,
+        "referring_domains": "231K",
+        "rd_dofollow_pct": 89,
+        "backlinks_num": 25000000,
+        "referring_domains_num": 231000
+      },
+      "thoughtworks.com": {
+        "DR": 84,
+        "backlinks": "262K",
+        "backlinks_dofollow_pct": 76,
+        "referring_domains": "19K",
+        "rd_dofollow_pct": 81,
+        "backlinks_num": 262000,
+        "referring_domains_num": 19000
+      }
+    },
+    "notes": [
+      "66degrees has more referring domains (5.3K) than several GCP peers with higher DR (e.g. Quantiphi 2.5K) \u2014 suggests link quality/profile composition differs; investigate spam vs editorial mix in Ubersuggest/Ahrefs full",
+      "Organic traffic not available on free Ahrefs checker",
+      "UR locked behind Ahrefs SEO Toolbar"
+    ]
+  },
+  "hypestat_organic": {
+    "note": "HypeStat often mirrors SEMrush organic estimates; many competitor pages are stale. Prefer Ahrefs for authority; treat organic estimates as directional only.",
+    "66degrees.com": {
+      "authority_score": 50,
+      "organic_keywords": 368,
+      "organic_traffic": 1656,
+      "organic_cost": 2018,
+      "referring_domains_hs": 117,
+      "backlinks_hs": 3084,
+      "monthly_visits_hs": 10060,
+      "monthly_visits_semrush": 8566,
+      "monthly_visits_similarweb": 9769,
+      "google_index": 285,
+      "last_updated": "May 2025",
+      "freshness": "stale_approx_1yr",
+      "source": "https://hypestat.com/info/66degrees.com"
+    },
+    "egen.ai": {
+      "authority_score": 51,
+      "organic_keywords": 423,
+      "organic_traffic": 1495,
+      "linking_domains": 66,
+      "freshness": "stale"
+    },
+    "datatonic.com": {
+      "authority_score": 52,
+      "organic_keywords": 753,
+      "organic_traffic": 131,
+      "linking_domains": 95,
+      "freshness": "stale"
+    },
+    "griddynamics.com": {
+      "authority_score": 58,
+      "organic_keywords": 4317,
+      "organic_traffic": 3379,
+      "linking_domains": 791,
+      "freshness": "stale"
+    },
+    "zencore.dev": {
+      "authority_score": 52,
+      "organic_keywords": 101,
+      "organic_traffic": 264,
+      "linking_domains": 40,
+      "freshness": "stale"
+    },
+    "slalom.com": {
+      "authority_score": 63,
+      "organic_keywords": 19805,
+      "organic_traffic": 71808,
+      "linking_domains": 1245,
+      "freshness": "stale"
+    },
+    "rackspace.com": {
+      "authority_score": 74,
+      "organic_keywords": 29691,
+      "organic_traffic": 170599,
+      "linking_domains": 5913,
+      "freshness": "fresh"
+    },
+    "epam.com": {
+      "authority_score": 70,
+      "organic_keywords": 33447,
+      "organic_traffic": 41363,
+      "linking_domains": 2762,
+      "freshness": "stale_apr2025"
+    },
+    "cognizant.com": {
+      "authority_score": 68,
+      "organic_keywords": 36303,
+      "organic_traffic": 186125,
+      "linking_domains": 5590,
+      "freshness": "stale"
+    },
+    "deloitte.com": {
+      "authority_score": 82,
+      "organic_keywords": 210586,
+      "organic_traffic": 504729,
+      "linking_domains": 108706,
+      "freshness": "fresh"
+    },
+    "thoughtworks.com": {
+      "authority_score": 70,
+      "organic_keywords": 12918,
+      "organic_traffic": 25726,
+      "linking_domains": 5776,
+      "freshness": "stale_apr2025"
+    },
+    "quantiphi.com": {
+      "note": "HypeStat page extremely stale (2018); use Ahrefs only",
+      "freshness": "unusable"
+    },
+    "sada.com": {
+      "note": "HypeStat page extremely stale (2020); use Ahrefs only",
+      "freshness": "unusable"
+    },
+    "onixnet.com": {
+      "note": "HypeStat stale 2020; Ahrefs preferred",
+      "freshness": "unusable"
+    },
+    "searce.com": {
+      "note": "HypeStat stale 2020; Ahrefs preferred",
+      "freshness": "unusable"
+    },
+    "pythian.com": {
+      "note": "HypeStat stale 2021; Ahrefs preferred",
+      "freshness": "unusable"
+    }
+  },
+  "keywords_retrieved": [
+    {
+      "keyword": "agentic ai",
+      "us_volume": 90500,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": -0.33,
+      "intent": "informational",
+      "funnel": "awareness",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "ai agents",
+      "us_volume": 49500,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": 0.49,
+      "intent": "informational",
+      "funnel": "awareness",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "gemini enterprise",
+      "us_volume": 22200,
+      "source": "Solorai/GKP",
+      "period": "Oct2025-Sep2026 avg",
+      "yoy_us": 29.83,
+      "intent": "commercial",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "kd": "Data required (Ubersuggest)",
+      "cpc": "Data required",
+      "paid_difficulty": "Data required"
+    },
+    {
+      "keyword": "ai readiness assessment",
+      "us_volume": 1900,
+      "kd": 44,
+      "cpc": null,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends",
+      "updated": "2026-11-26"
+    },
+    {
+      "keyword": "data migration services",
+      "us_volume": 1600,
+      "kd": 48,
+      "cpc": null,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends",
+      "updated": "2026-11-30"
+    },
+    {
+      "keyword": "data migration consulting services",
+      "us_volume": 480,
+      "kd": 19,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "cloud data migration services",
+      "us_volume": 590,
+      "kd": 51,
+      "intent": "commercial",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "data migration and modernization services",
+      "us_volume": 90,
+      "kd": 15,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "enterprise data migration services",
+      "us_volume": 70,
+      "kd": 11,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "data_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "enterprise ai readiness assessment",
+      "us_volume": 40,
+      "kd": 9,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "ai readiness assessment services",
+      "us_volume": 70,
+      "kd": 16,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "agentic_modernization",
+      "source": "KWS Trends related"
+    },
+    {
+      "keyword": "ai readiness assessment framework",
+      "us_volume": 110,
+      "kd": 26,
+      "intent": "informational",
+      "funnel": "consideration",
+      "pillar": "governance",
+      "source": "KWS Trends related"
+    }
+  ],
+  "keywords_volume_unavailable_require_ubersuggest": [
+    "agentic modernization",
+    "enterprise AI transformation",
+    "enterprise AI platform",
+    "AI agent development",
+    "agentic workflow automation",
+    "AI implementation services",
+    "AI pilot to production",
+    "enterprise AI governance",
+    "forward-deployed engineering",
+    "enterprise data modernization",
+    "AI-ready data",
+    "data engineering services",
+    "Google Cloud data modernization",
+    "BigQuery migration",
+    "data governance",
+    "data quality",
+    "data integration",
+    "mainframe modernization",
+    "legacy application modernization",
+    "application modernization services",
+    "mainframe migration",
+    "legacy code modernization",
+    "AI-assisted code modernization",
+    "technical debt reduction",
+    "infrastructure modernization",
+    "VMware migration",
+    "Google Cloud migration",
+    "GKE migration",
+    "cloud modernization services",
+    "cloud cost optimization",
+    "infrastructure automation",
+    "analytics modernization",
+    "Looker migration",
+    "LookML migration",
+    "business intelligence modernization",
+    "legacy BI migration",
+    "enterprise analytics modernization",
+    "AI governance framework",
+    "AI agent monitoring",
+    "enterprise AI risk management",
+    "human-in-the-loop AI",
+    "AI observability",
+    "AI adoption framework"
+  ],
+  "competitor_classification": [
+    {
+      "domain": "quantiphi.com",
+      "name": "Quantiphi",
+      "class": "A",
+      "url": "https://quantiphi.com/"
+    },
+    {
+      "domain": "egen.ai",
+      "name": "Egen",
+      "class": "A",
+      "url": "https://egen.ai/"
+    },
+    {
+      "domain": "onixnet.com",
+      "name": "Onix",
+      "class": "A",
+      "url": "https://www.onixnet.com/"
+    },
+    {
+      "domain": "sada.com",
+      "name": "SADA (Insight)",
+      "class": "A",
+      "url": "https://sada.com/"
+    },
+    {
+      "domain": "searce.com",
+      "name": "Searce",
+      "class": "A",
+      "url": "https://www.searce.com/"
+    },
+    {
+      "domain": "zencore.dev",
+      "name": "Zencore",
+      "class": "A",
+      "url": "https://zencore.dev/"
+    },
+    {
+      "domain": "datatonic.com",
+      "name": "Datatonic",
+      "class": "B",
+      "url": "https://datatonic.com/"
+    },
+    {
+      "domain": "pythian.com",
+      "name": "Pythian",
+      "class": "B",
+      "url": "https://www.pythian.com/"
+    },
+    {
+      "domain": "griddynamics.com",
+      "name": "Grid Dynamics",
+      "class": "C",
+      "url": "https://www.griddynamics.com/"
+    },
+    {
+      "domain": "slalom.com",
+      "name": "Slalom",
+      "class": "C",
+      "url": "https://www.slalom.com/"
+    },
+    {
+      "domain": "rackspace.com",
+      "name": "Rackspace",
+      "class": "C",
+      "url": "https://www.rackspace.com/"
+    },
+    {
+      "domain": "thoughtworks.com",
+      "name": "Thoughtworks",
+      "class": "C",
+      "url": "https://www.thoughtworks.com/"
+    },
+    {
+      "domain": "epam.com",
+      "name": "EPAM",
+      "class": "D",
+      "url": "https://www.epam.com/"
+    },
+    {
+      "domain": "cognizant.com",
+      "name": "Cognizant",
+      "class": "D",
+      "url": "https://www.cognizant.com/"
+    },
+    {
+      "domain": "deloitte.com",
+      "name": "Deloitte",
+      "class": "D",
+      "url": "https://www.deloitte.com/"
+    }
+  ],
+  "class_labels": {
+    "A": "Direct competitors (GCP specialist SI peers)",
+    "B": "Specialist Google Cloud / data competitors",
+    "C": "Enterprise AI and modernization competitors",
+    "D": "Broader strategic competitors"
+  },
+  "backlink_samples": {
+    "quantiphi.com": {
+      "dr": 70,
+      "backlinks": "21K",
+      "referring_domains": "2.5K",
+      "timestamp": "2026-12-03T12:43:35Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "nvidia.com",
+          "dr": 92,
+          "notes": "title: NeMo | Optimize, Specialize, and Govern AI Agents | NVIDIA; url: https://www.nvidia.com/en-us/ai-data-science/products/nemo/; anchor: Learn More; target: https://quantiphi.com/partners/nvidia/"
+        },
+        {
+          "domain": "mlds.analyticsindiamag.com",
+          "dr": 79,
+          "notes": "title: MLDS 2027 | Agentic AI Conference, Hyderabad & Bengaluru; url: https://mlds.analyticsindiamag.com/; anchor: Quantiphi Sponsor in 20222022 (opens in a new tab); target: https://quantiphi.com/"
+        },
+        {
+          "domain": "glassdoor.co.in",
+          "dr": 80,
+          "notes": "title: Working at Quantiphi | Glassdoor; url: https://www.glassdoor.co.in/Overview/Working-at-Quantiphi-EI_IE1143542.11,20.htm; anchor: View site; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "technopark.in",
+          "dr": 50,
+          "notes": "title: Detailed company information: Quantiphi Analytics Solutions Private Limited; url: https://technopark.in/company-details/6469; anchor: Website; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "quantiphi.wd1.myworkdayjobs.com",
+          "dr": 91,
+          "notes": "title: Search for Jobs; url: https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi; anchor: Quantiphi Privacy Policy (T&C); target: https://quantiphi.com/privacy-policy/"
+        },
+        {
+          "domain": "redoxengine.com",
+          "dr": 65,
+          "notes": "title: Platform Overview - Redox; url: https://redoxengine.com/platform-overview/; anchor: None; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "helpware.com",
+          "dr": 74,
+          "notes": "title: Top 11 artificial intelligence (AI) companies in 2026 | Helpware; url: https://helpware.com/blog/tech/top-ai-companies; anchor: For over 11 years, Quantiphi has been driving impact with GenAI pioneers, making it a; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "crunchbase.com",
+          "dr": 91,
+          "notes": "title: Quantiphi - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/quantiphi; anchor: www.quantiphi.com; target: http://www.quantiphi.com/"
+        },
+        {
+          "domain": "ivyproschool.com",
+          "dr": 14,
+          "notes": "title: Ivy Professional School | Official Blog Top 10 Data Analytics Companies in Mumbai; url: https://ivyproschool.com/blog/top-10-analytics-companies-in-mumbai-to-start-your-career/; anchor: Founded in 2013, Quantiphi specializes in leveraging advanced analytics, machine learning, and AI to; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "s-pro.io",
+          "dr": 59,
+          "notes": "title: Best Data Science Companies | Best 25 Companies For Data Scientists; url: https://s-pro.io/data-science-companies; anchor: Visit website; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "vidi-corp.com",
+          "dr": 68,
+          "notes": "title: Top 10 Data Analytics Companies in 2026 (Ranked & Reviewed); url: https://vidi-corp.com/top-10-data-analytics-consulting-services/; anchor: Website: https://quantiphi.com/; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "glassdoor.com",
+          "dr": 91,
+          "notes": "title: Working at Quantiphi | Glassdoor; url: https://www.glassdoor.com/Overview/Working-at-Quantiphi-EI_IE1143542.11,20.htm; anchor: View site; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "guidewire.com",
+          "dr": 75,
+          "notes": "title: Underwriting | Guidewire; url: https://www.guidewire.com/products/solutions/solutions-for-the-insurance-lifecycle/underwriting; anchor: Quantiphi; target: https://quantiphi.com/breaking-through-the-challenges-of-underwriting-with-ai/"
+        },
+        {
+          "domain": "builtin.com",
+          "dr": 86,
+          "notes": "title: 22 Data Analytics Companies in India to Know | Built In; url: https://builtin.com/articles/data-analytics-companies-in-india; anchor: problems. Quantiphi has offices in Mumbai, Bangalore and Trivandrum, and has been named as one of India\u2019s best workplaces in IT.; target: https://quantiphi.com/quantiphi-recognized-as-indias-best-workplaces-in-it-it-bpm-by-great-place-to-work-for-the-second-time/"
+        },
+        {
+          "domain": "cloud.google.com",
+          "dr": 100,
+          "notes": "title: Google Public Sector | Google Cloud; url: https://cloud.google.com/public-sector; anchor: Quantiphi logo; target: https://quantiphi.com/partners/google-cloud/"
+        },
+        {
+          "domain": "mspcompanies.us",
+          "dr": 26,
+          "notes": "title: Cloud MSP List 2026 with AWS, Azure and Google Cloud Partners; url: https://mspcompanies.us/cloud-msp-database; anchor: quantiphi.com; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "revenuebase.ai",
+          "dr": 53,
+          "notes": "title: Top 25 AI companies based in the United States; url: https://revenuebase.ai/companies/ai-companies/united-states; anchor: Quantiphi; target: https://quantiphi.com/"
+        },
+        {
+          "domain": "wininlifeacademy.com",
+          "dr": 9,
+          "notes": "title: Top Data Analytics Companies in India Hiring Freshers (2026 Guide) - Win in Life Academy; url: https://wininlifeacademy.com/blog/top-data-analytics-companies-in-india-hiring-freshers-2026-guide/; anchor: Career Page Link; target: https://quantiphi.com/careers/"
+        },
+        {
+          "domain": "apparo.org",
+          "dr": 44,
+          "notes": "title: 2025 ConnectivIT\u00ae Series - Apparo; url: https://apparo.org/event/2025-connectivit-series/; anchor: I Quantiphi(opens in new tab); target: https://quantiphi.com/"
+        },
+        {
+          "domain": "smartdatacollective.com",
+          "dr": 70,
+          "notes": "title: Machine Learning & AI Development Companies in 2026: Enterprise Platform Selection & Engineering Partner Shortlist; url: https://www.smartdatacollective.com/machine-learning-companies/; anchor: Quantiphi built its position as an ML engineering firm tightly aligned; target: https://quantiphi.com/"
+        }
+      ]
+    },
+    "datatonic.com": {
+      "dr": 56,
+      "backlinks": "7.5K",
+      "referring_domains": "2.0K",
+      "timestamp": "2026-12-03T12:44:12Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "uk.generation.org",
+          "dr": 74,
+          "notes": "title: Learners | Generation United Kingdom; url: https://uk.generation.org/learners/; anchor: Datatonic Logo; target: https://datatonic.com/"
+        },
+        {
+          "domain": "portable.io",
+          "dr": 50,
+          "notes": "title: Data Analytics Consulting - List of 200+ Firms (2024); url: https://portable.io/learn/data-analytics-consulting; anchor: None; target: https://montrealanalytics.com/ https://montrealanalytics.com/"
+        },
+        {
+          "domain": "datafold.com",
+          "dr": 60,
+          "notes": "title: Datafold Partners | Collaborating for Data Quality Excellence; url: https://www.datafold.com/partners/; anchor: Datatonic Datatonic Consulting Partner; target: https://datatonic.com/"
+        },
+        {
+          "domain": "winder.ai",
+          "dr": 43,
+          "notes": "title: Top MLOps Consulting Companies in 2026, Compared; url: https://winder.ai/top-mlops-consulting-companies-2026/; anchor: has spent years on one cloud and it shows: a multi-award-winning Google Cloud partnership that runs from Machine Learning Specialization Partner of the Year; target: https://datatonic.com/about/awards/"
+        },
+        {
+          "domain": "revenuebase.ai",
+          "dr": 53,
+          "notes": "title: Top 25 Deep learning consulting services Worldwide; url: https://revenuebase.ai/companies/browse/deep-learning-consulting-services; anchor: Datatonic; target: https://datatonic.com/"
+        },
+        {
+          "domain": "secloudexperts.com",
+          "dr": 16,
+          "notes": "title: Home | SE Cloud Experts; url: https://secloudexperts.com/en/; anchor: Datatonic Cloud application security and optimization; target: https://datatonic.com/"
+        },
+        {
+          "domain": "getdbt.com",
+          "dr": 82,
+          "notes": "title: Coalesce 2023 brought the dbt community together | dbt Labs; url: https://www.getdbt.com/blog/coalesce-2023-brought-the-dbt-community-together; anchor: Community Impact Partner of the Year: Datatonic; target: https://datatonic.com/"
+        },
+        {
+          "domain": "go.dev",
+          "dr": 91,
+          "notes": "title: Go Wiki: GoUsers - The Go Programming Language; url: https://go.dev/wiki/GoUsers; anchor: Syntio - github; target: https://www.syntio.net/"
+        },
+        {
+          "domain": "thectoclub.com",
+          "dr": 74,
+          "notes": "title: 20 Best Data Engineering Podcasts to Listen to in 2026; url: https://thectoclub.com/career/data-engineering-podcast/; anchor: Website; target: https://www.syntio.net/"
+        },
+        {
+          "domain": "dataconsultingfirms.com",
+          "dr": 8,
+          "notes": "title: Data Architecture Consulting Firms (2026 Evidence Ranking); url: https://dataconsultingfirms.com/data-architecture-consulting-firms; anchor: Unified Data + AI Platform\u2197; target: https://datatonic.com/services/unified-data-ai-platform/"
+        },
+        {
+          "domain": "uvik.net",
+          "dr": 62,
+          "notes": "title: AI Development Companies UK 2026 | Uvik Software; url: https://uvik.net/blog/ai-development-companies-uk/; anchor: Datatonic official website; target: https://datatonic.com/"
+        },
+        {
+          "domain": "dashaus.hr",
+          "dr": 0,
+          "notes": "title: Das Haus | Architecture & Interior Design | Zagreb; url: https://www.dashaus.hr/; anchor: None; target: https://www.syntio.net/"
+        },
+        {
+          "domain": "crunchbase.com",
+          "dr": 91,
+          "notes": "title: Datatonic - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/datatonic; anchor: datatonic.com/; target: https://datatonic.com/"
+        },
+        {
+          "domain": "newswire.ca",
+          "dr": 87,
+          "notes": "title: AI Didn't Break the Workforce. Bad Implementation Did.; url: https://www.newswire.ca/news-releases/ai-didn-t-break-the-workforce-bad-implementation-did--847939646.html; anchor: Datatonic; target: https://edge.prnewswire.com/c/link/?t=0&l=en&o=4616416-1&h=359461955&u=https://datatonic.com/?utm_source=Press%20Release&utm_medium=Wire&utm_campaign=JOTO%20PR&a=Datatonic"
+        },
+        {
+          "domain": "cloud.google.com",
+          "dr": 100,
+          "notes": "title: Sky Case Study | Google Cloud; url: https://cloud.google.com/customers/sky-uk; anchor: To do that, Sky worked with Google Cloud partner Datatonic to create a solution on Google Cloud . By landing; target: https://datatonic.com/"
+        },
+        {
+          "domain": "builtin.com",
+          "dr": 86,
+          "notes": "title: 20 Top Companies in Geneva | Built In; url: https://builtin.com/articles/geneva-companies; anchor: Datatonic is a software and technology consulting firm that focuses on; target: https://datatonic.com/"
+        },
+        {
+          "domain": "ncsc.gov.uk",
+          "dr": 90,
+          "notes": "title: Machine learning principles | Part 2: Secure development | 2.3 Manage the full life cycle of models and datasets | National Cyber Security Centre; url: https://www.ncsc.gov.uk/collection/machine-learning-principles/secure-development/manage-life-cycle; anchor: The data from a Model Card and a Data Card is complementary . Whilst the former contains information about the model, the; target: https://datatonic.com/insights/responsible-ai-data-model-cards/"
+        },
+        {
+          "domain": "apply.workable.com",
+          "dr": 90,
+          "notes": "title: Montreal Analytics - Current Openings; url: https://apply.workable.com/montrealanalytics/; anchor: View website; target: "
+        },
+        {
+          "domain": "towardsdatascience.com",
+          "dr": 88,
+          "notes": "title: Understand and Compare Cloud Functions vs Cloud Run | Towards Data Science; url: https://towardsdatascience.com/understand-and-compare-cloud-functions-vs-cloud-run-5afc2beb2fb/; anchor: [2] https://datatonic.com/insights/cloud-functions-cloud-run-model-serving/; target: https://datatonic.com/insights/cloud-functions-cloud-run-model-serving/"
+        },
+        {
+          "domain": "pitchbook.com",
+          "dr": 84,
+          "notes": "title: Montreal Analytics 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook; url: https://pitchbook.com/profiles/company/731905-93; anchor: www.montrealanalytics.com; target: https://www.datatonic.com/"
+        }
+      ]
+    },
+    "onixnet.com": {
+      "dr": 55,
+      "backlinks": "11K",
+      "referring_domains": "2.5K",
+      "timestamp": "2026-12-03T12:44:47Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "online.maryville.edu",
+          "dr": 79,
+          "notes": "title: AI vs. Human Intelligence | Maryville Online; url: https://online.maryville.edu/blog/ai-vs-human-intelligence/; anchor: pinpoint accuracy. For example, in fields like healthcare and finance, AI-powered systems can analyze medical imagesExternal link:open_in_new , detect fraudulent activities, and even predict market trends with; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+        },
+        {
+          "domain": "cloud.google.com",
+          "dr": 100,
+          "notes": "title: Hybrid And Multicloud Application Platform | Google Cloud; url: https://cloud.google.com/solutions/hybrid-and-multicloud-application-platform; anchor: Onix; target: https://www.onixnet.com/"
+        },
+        {
+          "domain": "cmswire.com",
+          "dr": 84,
+          "notes": "title: What Is a Call Center? Types, Tech and Metrics for 2026; url: https://www.cmswire.com/customer-experience/what-is-a-call-center-a-detailed-guide/; anchor: Ramnish Singh, SVP of solutions engineering at Onix , a cloud and AI solutions provider, explained that CCAI; target: https://www.onixnet.com/"
+        },
+        {
+          "domain": "apu.apus.edu",
+          "dr": 75,
+          "notes": "title: Artificial Intelligence and Machine Learning in Healthcare | American Public University (APU); url: https://www.apu.apus.edu/area-of-study/nursing-and-health-sciences/resources/artificial-intelligence-and-machine-learning-in-healthcare/; anchor: healthcare helps to improve patient data, patient experience, and outcomes. According to Onix , data from a Harvard University study estimates that:; target: https://www.onixnet.com/blog/how-ai-technology-is-poised-to-make-healthcare-more-affordable/"
+        },
+        {
+          "domain": "mspcompanies.us",
+          "dr": 26,
+          "notes": "title: Cloud MSP List 2026 with AWS, Azure and Google Cloud Partners; url: https://mspcompanies.us/cloud-msp-database; anchor: onixnet.com; target: https://onixnet.com/"
+        },
+        {
+          "domain": "brandfetch.com",
+          "dr": 73,
+          "notes": "title: Onix Logo & Brand Assets (SVG, PNG and vector) - Brandfetch; url: https://brandfetch.com/onixnet.com; anchor: onixnet.com; target: https://onixnet.com/"
+        },
+        {
+          "domain": "builtinpune.in",
+          "dr": 6,
+          "notes": "title: Onix Pune Office: Careers, Perks + Culture | Built In Pune; url: https://builtinpune.in/company/onix; anchor: View Website; target: http://www.onixnet.com/"
+        },
+        {
+          "domain": "revenuebase.ai",
+          "dr": 53,
+          "notes": "title: Top 25 Cloud application development companies Worldwide; url: https://revenuebase.ai/companies/browse/cloud-application-development-companies; anchor: ONIX; target: https://onixnet.com/"
+        },
+        {
+          "domain": "dataversity.net",
+          "dr": 79,
+          "notes": "title: Data Analytics Platforms: Features and Benefits - Dataversity; url: https://www.dataversity.net/articles/data-analytics-platforms-features-and-benefits/; anchor: using prescriptive analytics platforms are numerous. They empower decision-makers with real-time insights that drive more informed choices. By simulating different scenarios and; target: https://www.onixnet.com/blog/unlocking-business-potential-the-power-of-real-time-data-analytics-and-modernization/"
+        },
+        {
+          "domain": "tamtam.ai",
+          "dr": 15,
+          "notes": "title: The 36 largest managed service providers in New Jersey (2026 list); url: https://www.tamtam.ai/l/managed-service-providers-new-jersey; anchor: Onix onixnet.com; target: https://www.onixnet.com/"
+        },
+        {
+          "domain": "seeklogo.com",
+          "dr": 67,
+          "notes": "title: Onix Logo PNG Vector (PDF) Free Download; url: https://seeklogo.com/vector-logo/434368/onix; anchor: onixnet.com; target: https://www.onixnet.com/"
+        },
+        {
+          "domain": "gomotionapp.com",
+          "dr": 82,
+          "notes": "title: SwimNKB - Toward Excellence; url: https://www.gomotionapp.com/canmac/__eventform__/95064_Psych.htm?team=canmac; anchor: None; target: http://www.onixnet.com/"
+        },
+        {
+          "domain": "appsresellers.net",
+          "dr": 5,
+          "notes": "title: Find a Google Workspace Reseller; url: https://www.appsresellers.net/; anchor: www.onixnet.com; target: http://www.onixnet.com/"
+        },
+        {
+          "domain": "conferenceparties.com",
+          "dr": 59,
+          "notes": "title: Google Cloud Next 26 Parties \u2013 Unofficial List of Google Cloud Next 26 Conference & Vendor Parties; url: https://conferenceparties.com/next26/; anchor: Bollywood Nights Live:Onix's Google Cloud Next After PartyRequest an Invite; target: https://www.onixnet.com/google-next-26-after-party/"
+        },
+        {
+          "domain": "ultralytics.com",
+          "dr": 77,
+          "notes": "title: 10 principais benef\u00edcios da IA na sa\u00fade | Ultralytics; url: https://www.ultralytics.com/pt/blog/top-10-benefits-of-artificial-intelligence-in-healthcare; anchor: Um bom exemplo \u00e9 a utiliza\u00e7\u00e3o de aprendizagem autom\u00e1tica para analisar imagens de resson\u00e2ncia magn\u00e9tica de tumores cerebrais . Os m\u00e9todos tradicionais podem demorar at\u00e9 40 minutos a; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+        },
+        {
+          "domain": "prnewswire.com",
+          "dr": 92,
+          "notes": "title: Onix Deepens Strategic Collaboration with Google Cloud to Help Accelerate Enterprise-Scale Cloud, Data, and Agentic AI Transformation; url: https://www.prnewswire.com/news-releases/onix-deepens-strategic-collaboration-with-google-cloud-to-help-accelerate-enterprise-scale-cloud-data-and-agentic-ai-transformation-302734706.html; anchor: Onix is a pioneer in cloud, data, and AI-driven solutions, delivering; target: https://edge.prnewswire.com/c/link/?t=0&l=en&o=4657676-1&h=1228664376&u=http://www.onixnet.com./&a=Onix"
+        },
+        {
+          "domain": "adamfard.com",
+          "dr": 58,
+          "notes": "title: How AI Healthcare Startups are Redefining Medical Innovation; url: https://adamfard.com/blog/ai-healthcare-startups; anchor: medical imaging, with advanced algorithms providing more precise and rapid analysis of images , aiding early cancer detection while decreasing reliance on radiologists; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+        },
+        {
+          "domain": "fluence.ai",
+          "dr": 50,
+          "notes": "title: 13 Most Common Cloud Migration Challenges (& Solutions) - Fluence Cloud; url: https://fluence.ai/blog/common-cloud-migration-challenges-solutions/; anchor: In 2026, 38% of enterprises waste over 30% of their cloud spending related to cloud migration. These numbers show that even with; target: https://www.onixnet.com/blog/overrunning-your-cloud-migration-costs-heres-how-to-mitigate-them/"
+        },
+        {
+          "domain": "moderndata101.substack.com",
+          "dr": 94,
+          "notes": "title: Context Decoded: 10 Meanings of Context in AI; url: https://moderndata101.substack.com/p/10-meanings-of-context-in-ai; anchor: Onix, The semantic layer is not enough; target: https://www.onixnet.com/blog/the-semantic-layer-is-not-enough/"
+        },
+        {
+          "domain": "crunchbase.com",
+          "dr": 91,
+          "notes": "title: Onix - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/onix; anchor: www.onixnet.com/; target: https://www.onixnet.com/"
+        }
+      ]
+    },
+    "thoughtworks.com": {
+      "dr": 84,
+      "backlinks": "262K",
+      "referring_domains": "19K",
+      "timestamp": "2026-12-03T12:45:23Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "en.wikipedia.org",
+          "dr": 97,
+          "notes": "title: Python (programming language); url: https://en.wikipedia.org/wiki/Python_(programming_language); anchor: Ramalho, Luciano (May 2022). Fluent Python . O'Reilly Media. ISBN; target: https://www.thoughtworks.com/insights/books/fluent-python-2nd-edition"
+        },
+        {
+          "domain": "martinfowler.com",
+          "dr": 89,
+          "notes": "title: What Is Code?; url: https://martinfowler.com/articles/what-is-code.html; anchor: Home; target: https://thoughtworks.com/"
+        },
+        {
+          "domain": "k6.io",
+          "dr": 77,
+          "notes": "title: Load testing for engineering teams | Grafana k6; url: https://k6.io/; anchor: None; target: https://www.thoughtworks.com/radar/tools/k6"
+        },
+        {
+          "domain": "typesense.org",
+          "dr": 74,
+          "notes": "title: Typesense | Open Source Alternative to Algolia + Pinecone; url: https://typesense.org/; anchor: Typesense on ThoughtWorks Technology Radar; target: https://www.thoughtworks.com/en-us/radar/tools?blipid=202203031"
+        },
+        {
+          "domain": "react-hook-form.com",
+          "dr": 77,
+          "notes": "title: React Hook Form - Performant React Form Validation Library; url: https://react-hook-form.com/; anchor: Featured in the Thoughtworks Technology Radar under Languages & Frameworks, adopted since 2025.; target: https://www.thoughtworks.com/en-au/radar/languages-and-frameworks/react-hook-form"
+        },
+        {
+          "domain": "locust.io",
+          "dr": 76,
+          "notes": "title: Locust - A modern load testing framework; url: https://locust.io/; anchor: None; target: https://www.thoughtworks.com/radar/tools/locust"
+        },
+        {
+          "domain": "inventwithpython.com",
+          "dr": 67,
+          "notes": "title: The Big Book of Small Python Projects - Invent with Python; url: https://inventwithpython.com/bigbookpython/; anchor: \u2014 Luciano Ramalho , Technical Principal at ThoughtWorks and author of Fluent Python; target: https://www.thoughtworks.com/profiles/l/luciano-ramalho"
+        },
+        {
+          "domain": "micro-frontends.org",
+          "dr": 71,
+          "notes": "title: Micro\u2006Frontends - extending the microservice idea to frontend development; url: https://micro-frontends.org/; anchor: The termMicro Frontendsfirst came up in ThoughtWorks Technology Radar at the end of 2016. It extends the concepts of; target: https://www.thoughtworks.com/radar/techniques/micro-frontends"
+        },
+        {
+          "domain": "refactoring.com",
+          "dr": 73,
+          "notes": "title: Refactoring; url: https://refactoring.com/; anchor: Engineering; target: https://www.thoughtworks.com/engineering"
+        },
+        {
+          "domain": "ibm.com",
+          "dr": 93,
+          "notes": "title: What Is a Data Product? | IBM; url: https://www.ibm.com/think/topics/data-product; anchor: The concept of data products gained prominence in 2019 when Zhamak Dehghani , a director of technology for IT consultancy firm ThoughtWorks,; target: https://www.thoughtworks.com/en-us/profiles/z/zhamak-dehghani"
+        },
+        {
+          "domain": "builtin.com",
+          "dr": 86,
+          "notes": "title: 26 IT Companies in India to Know | Built In; url: https://builtin.com/articles/top-it-companies-in-india; anchor: What they do:American IT consulting firm Thoughtworks works with companies across a range of industries, including healthcare; target: https://www.thoughtworks.com/"
+        },
+        {
+          "domain": "newsletter.pragmaticengineer.com",
+          "dr": 80,
+          "notes": "title: What are Forward Deployed Engineers, and why are they so in demand?; url: https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers; anchor: evals; target: https://www.thoughtworks.com/en-us/insights/decoder/a/ai-evals"
+        },
+        {
+          "domain": "ng.ant.design",
+          "dr": 80,
+          "notes": "title: NG-ZORRO - Angular UI component library; url: https://ng.ant.design/; anchor: ThoughtWorks; target: https://www.thoughtworks.com/"
+        },
+        {
+          "domain": "getunleash.io",
+          "dr": 74,
+          "notes": "title: Enterprise Feature Management Platform with an Open Source Core | Unleash; url: https://www.getunleash.io/; anchor: Recognized by industry analysts Thoughtworks Technology Radar; target: https://www.thoughtworks.com/radar/tools/unleash"
+        },
+        {
+          "domain": "configcat.com",
+          "dr": 68,
+          "notes": "title: ConfigCat - Feature Flag Service for Teams; url: https://configcat.com/; anchor: - ThoughtWorks Technology Radar; target: https://assets.thoughtworks.com/assets/technology-radar-vol-22-en.pdf"
+        },
+        {
+          "domain": "continuousdelivery.com",
+          "dr": 72,
+          "notes": "title: What is Continuous Delivery? - Continuous Delivery; url: https://continuousdelivery.com/; anchor: Techniques such as A/B testing enable us to take a hypothesis-driven approach to product development whereby we can test ideas with users before building out; target: https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development"
+        },
+        {
+          "domain": "nx.dev",
+          "dr": 78,
+          "notes": "title: What is Micro Frontend Architecture? | Nx; url: https://nx.dev/docs/kb/micro-frontend-architecture; anchor: Micro frontend anarchy is a setup that mixes competing technologies, such as Angular; target: https://www.thoughtworks.com/en-ca/radar/techniques/micro-frontend-anarchy"
+        },
+        {
+          "domain": "testomat.io",
+          "dr": 54,
+          "notes": "title: SDET Full Form: What Is an SDET and What Do They Do?; url: https://testomat.io/blog/what-is-sdet-software-development-engineer-in-test-explained/; anchor: UI, Playwright has become the community-recommended default for new projects. ThoughtWorks Technology Radar volumes since 2024 list Playwright in the Adopt ring and; target: https://www.thoughtworks.com/radar"
+        },
+        {
+          "domain": "gocd.org",
+          "dr": 70,
+          "notes": "title: Open Source Continuous Delivery and Release Automation Server | GoCD; url: https://www.gocd.org/index.html; anchor: GoCD is an open-source project, sponsored by Thoughtworks Inc. under the Apache License, Version 2.0; target: https://www.thoughtworks.com/"
+        },
+        {
+          "domain": "leewayhertz.com",
+          "dr": 72,
+          "notes": "title: Custom software development: Types, process and benefits; url: https://www.leewayhertz.com/what-is-custom-software-development/; anchor: Thoughtworks\u2019 2026 analysis of AI and software delivery [ 1 ] emphasizes the role of AI in system modernization, quality; target: https://www.thoughtworks.com/en-in/insights/looking-glass/looking-glass-2026/AI-and-software-delivery"
+        }
+      ]
+    },
+    "egen.ai": {
+      "dr": 63,
+      "backlinks": "26K",
+      "referring_domains": "4.9K",
+      "timestamp": "2026-12-03T12:45:58Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "en.wikipedia.org",
+          "dr": 97,
+          "notes": "title: Memphis, Tennessee; url: https://en.wikipedia.org/wiki/Memphis,_Tennessee; anchor: Baolin Liu, SpringML (February 2019). \"Partnership with City of Memphis to Improve City Services\" .SpringML.com. Archived from the original on February 3, 2022; target: https://www.springml.com/blog/partnership-with-city-of-memphis-to-improve-city-services/"
+        },
+        {
+          "domain": "scalingup.com",
+          "dr": 70,
+          "notes": "title: Scaling Up Performance Platform -- Growing Leaders and Companies; url: https://scalingup.com/; anchor: Technology powered by Egen; target: https://egen.solutions/"
+        },
+        {
+          "domain": "cloud.google.com",
+          "dr": 100,
+          "notes": "title: EdTech solutions | Google Cloud; url: https://cloud.google.com/edu/edtech; anchor: SpringML; target: https://www.springml.com/google-cloud/"
+        },
+        {
+          "domain": "portable.io",
+          "dr": 50,
+          "notes": "title: Data Analytics Consulting - List of 200+ Firms (2024); url: https://portable.io/learn/data-analytics-consulting; anchor: None; target: https://springml.com/ https://springml.com/"
+        },
+        {
+          "domain": "revenuebase.ai",
+          "dr": 53,
+          "notes": "title: Top 25 Cloud engineering services Worldwide; url: https://revenuebase.ai/companies/browse/cloud-engineering-services; anchor: EGEN; target: https://egen.ai/"
+        },
+        {
+          "domain": "inven.ai",
+          "dr": 50,
+          "notes": "title: Inven 2026; url: https://www.inven.ai/company-lists/top-23-artificial-intelligence-companies-in-illinois; anchor: SpringML, Inc.; target: https://springml.com/"
+        },
+        {
+          "domain": "jobs.lever.co",
+          "dr": 91,
+          "notes": "title: Egen; url: https://jobs.lever.co/egen; anchor: Egen Home Page; target: https://egen.ai/"
+        },
+        {
+          "domain": "recognize.com",
+          "dr": 43,
+          "notes": "title: SpringML announces merger with Egen - Recognize; url: https://recognize.com/springml-announces-merger-with-egen-establishing-a-powerful-technology-services-company-unleashing-the-power-of-data-and-ai/; anchor: SpringML brand at Booth #430 . For more information visit www.egen.solutions.; target: https://egen.solutions/"
+        },
+        {
+          "domain": "obsium.io",
+          "dr": 10,
+          "notes": "title: 10 Google Cloud Consulting Companies Compared | Obsium; url: https://obsium.io/blog/top-google-cloud-consulting-companies/; anchor: Egen: cloud services . Website screenshot, November 2026.; target: https://egen.ai/capabilities/cloud/"
+        },
+        {
+          "domain": "greatplacetowork.com",
+          "dr": 86,
+          "notes": "title: Working at Egen Solutions, Inc. | Great Place To Work\u00ae; url: https://www.greatplacetowork.com/certified-company/7007189; anchor: Visit Their Website; target: https://egen.solutions/"
+        },
+        {
+          "domain": "tamtam.ai",
+          "dr": 15,
+          "notes": "title: Top 100 IT Services and IT Consulting companies in Illinois (2026 list); url: https://www.tamtam.ai/l/it-services-and-it-consulting-companies-illinois; anchor: Egen egen.ai; target: https://egen.ai/"
+        },
+        {
+          "domain": "crunchbase.com",
+          "dr": 91,
+          "notes": "title: SpringML - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/springml; anchor: www.springml.com; target: http://www.springml.com/"
+        },
+        {
+          "domain": "builtin.com",
+          "dr": 86,
+          "notes": "title: Egen Jobs + Careers | Built In; url: https://builtin.com/company/egen/jobs; anchor: View Website; target: https://egen.solutions/"
+        },
+        {
+          "domain": "haystackapp.io",
+          "dr": 35,
+          "notes": "title: Egen Careers: 22 Open Jobs (Nov 2026) | Haystack; url: https://haystackapp.io/companies/egen; anchor: egen.ai; target: https://egen.ai/"
+        },
+        {
+          "domain": "habr.com",
+          "dr": 88,
+          "notes": "title: \u0417\u043d\u0430\u043a\u043e\u043c\u0441\u0442\u0432\u043e \u0441 ConcourseCI / \u0425\u0430\u0431\u0440; url: https://habr.com/ru/articles/347186/; anchor: \u0421\u0430\u0439\u0442 \u0441 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0439 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u0435\u0439; target: https://concoursetutorial.com/"
+        },
+        {
+          "domain": "gtmnow.com",
+          "dr": 76,
+          "notes": "title: Best 150+ Sales Tools: The Complete List for 2023 (Updated) - GTMnow; url: https://gtmnow.com/sales-tools/; anchor: SpringML; target: http://www.springml.com/"
+        },
+        {
+          "domain": "fortune.com",
+          "dr": 92,
+          "notes": "title: Egen Solutions Company Profile, Stock Price, News, Rankings | Fortune; url: https://fortune.com/company/egen-solutions/; anchor: None; target: https://egen.solutions/ https://egen.solutions/"
+        },
+        {
+          "domain": "events.govtech.com",
+          "dr": 85,
+          "notes": "title: Massachusetts Digital Government Summit 2025; url: https://events.govtech.com/Massachusetts-Digital-Government-Summit-2025; anchor: Egen Patron Plus Sponsor; target: https://egen.ai/"
+        },
+        {
+          "domain": "agentjesse.ai",
+          "dr": 11,
+          "notes": "title: Google Cloud Next 2027 Companies & Sponsors | Agent Jesse; url: https://agentjesse.ai/lists/google-cloud-next-2027-companies; anchor: Egen; target: https://egen.ai/"
+        },
+        {
+          "domain": "devopedia.org",
+          "dr": 68,
+          "notes": "title: OHIF Viewer; url: https://devopedia.org/ohif-viewer; anchor: SpringML. 2020. \"SpringML\u2019s Managed OHIF DICOM Viewer.\" Press release, SpringML, October 13. Updated 2022-07-28. Accessed 2023-03-02.; target: https://www.springml.com/press/managed-ohif-dicom-viewer/"
+        }
+      ]
+    },
+    "zencore.dev": {
+      "dr": 28,
+      "backlinks": "2.5K",
+      "referring_domains": "1.1K",
+      "timestamp": "2026-12-03T12:46:33Z",
+      "n_samples": 20,
+      "sample_referrers": [
+        {
+          "domain": "cloud.google.com",
+          "dr": 100,
+          "notes": "title: Building streaming data pipelines on Google Cloud | Google Cloud Blog; url: https://cloud.google.com/blog/products/data-analytics/building-streaming-data-pipelines; anchor: I'd like to thank my co-author Graham Polley from Zencore for his contributions to this post - find him on; target: https://zencore.dev/"
+        },
+        {
+          "domain": "conferenceparties.com",
+          "dr": 59,
+          "notes": "title: Google Cloud Next 26 Parties \u2013 Unofficial List of Google Cloud Next 26 Conference & Vendor Parties; url: https://conferenceparties.com/next26/; anchor: Our Exclusive Party!Request an Invite; target: https://zencore.dev/google-cloud-next-hh"
+        },
+        {
+          "domain": "revenuebase.ai",
+          "dr": 53,
+          "notes": "title: Top 25 Cloud consulting service providers based in San Francisco, United States; url: https://revenuebase.ai/companies/cloud-consulting-service-providers/united-states/san-francisco; anchor: Zencore; target: https://zencore.dev/"
+        },
+        {
+          "domain": "superstepcapital.com",
+          "dr": 10,
+          "notes": "title: Investments | Superstep Capital; url: https://www.superstepcapital.com/investments; anchor: Data & AI; target: https://zencore.dev/"
+        },
+        {
+          "domain": "bengaddis.com",
+          "dr": 6,
+          "notes": "title: Ben Gaddis | Speaker, author and investor; url: https://www.bengaddis.com/; anchor: Superstep Capital Invests in Zencore to Build the Leading Independent Google Cloud AI Services Platform; target: https://zencore.dev/in-the-news/superstep-pr-2026"
+        },
+        {
+          "domain": "remoterocketship.com",
+          "dr": 54,
+          "notes": "title: Remote Implementation Manager Jobs in the UK; url: https://www.remoterocketship.com/gb/jobs/implementation-manager/; anchor: Website LinkedIn All Job Openings; target: https://zencore.dev/"
+        },
+        {
+          "domain": "obsium.io",
+          "dr": 10,
+          "notes": "title: 10 Google Cloud Consulting Companies Compared | Obsium; url: https://obsium.io/blog/top-google-cloud-consulting-companies/; anchor: Zencore: cloud native infrastructure . Website screenshot, November 2026.; target: https://zencore.dev/solutions/cloud-native-infrastructure/"
+        },
+        {
+          "domain": "cloudonair.withgoogle.com",
+          "dr": 91,
+          "notes": "title: Menu - Google Cloud Summit DACH 2026; url: https://cloudonair.withgoogle.com/events/google-cloud-summit-dach-2026; anchor: Learn more; target: https://zencore.dev/google-cloud-summit"
+        },
+        {
+          "domain": "jobs.lever.co",
+          "dr": 91,
+          "notes": "title: Zencore - Principal Architect, AI/ML; url: https://jobs.lever.co/zencore/a1ce6e43-e5f6-42fb-a2b6-790ebad7913d/apply; anchor: Zencore Home Page; target: http://zencore.dev/"
+        },
+        {
+          "domain": "businesswire.com",
+          "dr": 92,
+          "notes": "title: Superstep Capital Invests in Zencore to Build the Leading Independent Google Cloud AI Services Platform; url: https://www.businesswire.com/news/home/20260825789094/en/Superstep-Capital-Invests-in-Zencore-to-Build-the-Leading-Independent-Google-Cloud-AI-Services-Platform; anchor: Zencore Logo; target: https://zencore.dev/"
+        },
+        {
+          "domain": "digitalogy.co",
+          "dr": 27,
+          "notes": "title: Clients Testimonials - Digitalogy; url: https://www.digitalogy.co/clients; anchor: zencore; target: https://zencore.dev/"
+        },
+        {
+          "domain": "cloudpartnerfinder.com",
+          "dr": 0,
+          "notes": "title: GCP Partner Finder | Google Cloud Consulting Partners; url: https://cloudpartnerfinder.com/gcp-partners/; anchor: WebsiteVisit for Zencore (opens in new tab); target: https://zencore.dev/"
+        },
+        {
+          "domain": "builtin.com",
+          "dr": 86,
+          "notes": "title: Zencore Careers, Perks + Culture | Built In; url: https://builtin.com/company/zencore; anchor: View Website; target: https://zencore.dev/"
+        },
+        {
+          "domain": "prjctrmentor.com",
+          "dr": 35,
+          "notes": "title: \u0417\u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u0433\u043e \u043c\u0435\u043d\u0442\u043e\u0440\u0430 \u0437 Tech; url: https://www.prjctrmentor.com/mentors/dev-data-science; anchor: Senior Cloud Architect \u0443 Zencore; target: https://zencore.dev/"
+        },
+        {
+          "domain": "trulyremote.co",
+          "dr": 21,
+          "notes": "title: Remote jobs at Zencore - Truly Remote; url: https://trulyremote.co/company/zencore; anchor: Company Website; target: https://zencore.dev/"
+        },
+        {
+          "domain": "me.sh",
+          "dr": 66,
+          "notes": "title: Brett DiDonato - LinkedIn, Twitter; url: https://me.sh/profile/brett-didonato; anchor: ecosystem. 2; target: https://zencore.dev/solutions/ml-ai/"
+        },
+        {
+          "domain": "foresite.com",
+          "dr": 53,
+          "notes": "title: Survive & Thrive at Google Cloud Next 2026; url: https://foresite.com/blog/survive-thrive-at-google-cloud-next-2026; anchor: RSVP Now \u2192; target: https://zencore.dev/google-cloud-next-hh"
+        },
+        {
+          "domain": "aiagencysearch.com",
+          "dr": 13,
+          "notes": "title: San Francisco AI Agencies | Compare AI Firms by Service; url: https://aiagencysearch.com/ai-agencies/san-francisco; anchor: Zencore San Francisco, United States; target: https://zencore.dev/"
+        },
+        {
+          "domain": "snorkel.ai",
+          "dr": 72,
+          "notes": "title: How to scale chatbot development with Google Dialogflow and Snorkel Flow | Snorkel AI; url: https://snorkel.ai/blog/how-to-scale-chatbot-development-with-google-dialogflow-and-snorkel-flow/; anchor: sophisticated, AI-driven solutions. To learn more, set up a free consultation .; target: https://zencore.dev/start/"
+        },
+        {
+          "domain": "thestreet.com",
+          "dr": 87,
+          "notes": "title: The next phase of AI spending is already underway - TheStreet; url: https://www.thestreet.com/investing/the-next-phase-of-ai-spending-is-already-underway; anchor: Tesseyre told TheStreet. Tesseyre is the CTO and co-founder of Zencore , a Google Cloud Premier Partner founded by former Google; target: https://www.zencore.dev/"
+        }
+      ]
+    }
+  },
+  "backlink_opportunities": [
+    {
+      "target": "cloud.google.com",
+      "category": "Google Cloud ecosystem",
+      "competitor_ref": "quantiphi.com, egen.ai, onixnet.com, datatonic.com, zencore.dev",
+      "source_example": "https://cloud.google.com/public-sector (Quantiphi logo); partner finder; awards pages",
+      "rationale": "Competitors appear on Google Cloud partner, public-sector, and awards surfaces. 66degrees already has partner profile and awards \u2014 expand to more co-marketing, customer stories, and solution listings.",
+      "pitch": "Propose Paradigm\u00b0 Data / Paradigm\u00b0 Legacy / Gemini Enterprise Industries customer story for Google Cloud Blog or partner success library.",
+      "asset": "Customer story + architecture diagram + measurable outcomes",
+      "score": {
+        "topical_relevance": 30,
+        "audience_referral_value": 20,
+        "editorial_quality": 20,
+        "indexability_page_context": 15,
+        "relationship_eligibility": 10,
+        "link_placement_quality": 5,
+        "total": 100
+      },
+      "contact_route": "https://cloud.google.com/find-a-partner/partner/66degrees ; Google Cloud partner marketing / PR channels via alliances team",
+      "owner": "Alliances + Content",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "cloudonair.withgoogle.com",
+      "category": "Google Cloud ecosystem",
+      "competitor_ref": "zencore.dev",
+      "source_example": "Ahrefs sample referrer to zencore.dev",
+      "rationale": "Google Cloud OnAir webinar platform links speakers/partners; Zencore appears in free sample. High editorial trust.",
+      "pitch": "Pitch Paradigm\u00b0OS + Gemini Enterprise for Industries webinar.",
+      "asset": "Webinar + demo recording",
+      "score": {
+        "topical_relevance": 28,
+        "audience_referral_value": 18,
+        "editorial_quality": 20,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 8,
+        "link_placement_quality": 4,
+        "total": 92
+      },
+      "contact_route": "Google Cloud partner webinar / Cloud OnAir submission via partner manager",
+      "owner": "Alliances",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "cmswire.com",
+      "category": "Enterprise technology publications",
+      "competitor_ref": "onixnet.com",
+      "source_example": "Ahrefs sample: cmswire.com \u2192 onixnet.com",
+      "rationale": "CMSWire covers digital experience/AI ops; Onix earned a placement. Strong B2B editorial audience.",
+      "pitch": "Guest contribution: Governing agentic workflows from modernization to production.",
+      "asset": "1,800\u20132,400 word executive POV",
+      "score": {
+        "topical_relevance": 26,
+        "audience_referral_value": 18,
+        "editorial_quality": 18,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 7,
+        "link_placement_quality": 4,
+        "total": 87
+      },
+      "contact_route": "https://www.cmswire.com/ (Contribute / Contact editorial \u2014 do not invent personal emails)",
+      "owner": "Content + PR",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "dataconsultingfirms.com",
+      "category": "Business directories",
+      "competitor_ref": "datatonic.com",
+      "source_example": "Ahrefs sample listing Datatonic",
+      "rationale": "Industry directory listing competitors; low-medium authority but category-relevant referral.",
+      "pitch": "Submit 66degrees / Paradigm\u00b0 profile with Google Cloud specialization.",
+      "asset": "Company profile + case study summary",
+      "score": {
+        "topical_relevance": 18,
+        "audience_referral_value": 10,
+        "editorial_quality": 8,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 8,
+        "link_placement_quality": 3,
+        "total": 59
+      },
+      "contact_route": "Directory submission form on site",
+      "owner": "Demand Gen",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "dataversity.net",
+      "category": "AI and data publications",
+      "competitor_ref": "onixnet.com",
+      "source_example": "Ahrefs sample: dataversity.net \u2192 onixnet.com",
+      "rationale": "DATAVERSITY is a core data/AI editorial property. High topical fit for Paradigm\u00b0 Data.",
+      "pitch": "Byline on AI-ready data foundations / Looker semantic layer for agentic systems.",
+      "asset": "Technical article + diagram",
+      "score": {
+        "topical_relevance": 30,
+        "audience_referral_value": 18,
+        "editorial_quality": 18,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 7,
+        "link_placement_quality": 4,
+        "total": 91
+      },
+      "contact_route": "https://www.dataversity.net/ (editorial/contribute pages)",
+      "owner": "Content",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "towardsdatascience.com",
+      "category": "AI and data publications",
+      "competitor_ref": "datatonic.com",
+      "source_example": "Ahrefs sample referrer to datatonic.com",
+      "rationale": "High-authority data science publication; good for technical depth on modernization agents.",
+      "pitch": "Engineering deep-dive: Glass-box agentic data migration patterns on Google Cloud.",
+      "asset": "Technical tutorial 2,500+ words",
+      "score": {
+        "topical_relevance": 27,
+        "audience_referral_value": 16,
+        "editorial_quality": 17,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 5,
+        "link_placement_quality": 4,
+        "total": 83
+      },
+      "contact_route": "Towards Data Science contributor guidelines (Medium publication)",
+      "owner": "Engineering Marketing",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "smartdatacollective.com",
+      "category": "AI and data publications",
+      "competitor_ref": "quantiphi.com",
+      "source_example": "Ahrefs sample referrer",
+      "rationale": "Data/AI business publication used by peers.",
+      "pitch": "Why modernization sequencing determines agentic ROI.",
+      "asset": "Executive POV",
+      "score": {
+        "topical_relevance": 24,
+        "audience_referral_value": 14,
+        "editorial_quality": 14,
+        "indexability_page_context": 13,
+        "relationship_eligibility": 6,
+        "link_placement_quality": 3,
+        "total": 74
+      },
+      "contact_route": "Publication contact / guest post guidelines on site",
+      "owner": "PR",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "helpware.com",
+      "category": "Digital PR",
+      "competitor_ref": "quantiphi.com",
+      "source_example": "Top AI companies roundup linking Quantiphi",
+      "rationale": "Roundup/listicle PR placements drive referral and brand SERP saturation.",
+      "pitch": "Pitch 66degrees for 2027 AI/Google Cloud partner roundups with Paradigm\u00b0 proof points.",
+      "asset": "Media kit + 3 proof metrics",
+      "score": {
+        "topical_relevance": 20,
+        "audience_referral_value": 14,
+        "editorial_quality": 12,
+        "indexability_page_context": 13,
+        "relationship_eligibility": 6,
+        "link_placement_quality": 3,
+        "total": 68
+      },
+      "contact_route": "Editorial contact via site; HARO/Connectively-style pitches",
+      "owner": "PR",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "getdbt.com",
+      "category": "Technology partner directories",
+      "competitor_ref": "datatonic.com",
+      "source_example": "Ahrefs sample: getdbt.com \u2192 datatonic.com",
+      "rationale": "dbt partner/ecosystem pages; relevant for data modernization narrative.",
+      "pitch": "Partner listing / joint solution brief for BigQuery + Looker + dbt with Paradigm\u00b0 Data.",
+      "asset": "Integration brief",
+      "score": {
+        "topical_relevance": 25,
+        "audience_referral_value": 15,
+        "editorial_quality": 16,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 6,
+        "link_placement_quality": 4,
+        "total": 80
+      },
+      "contact_route": "dbt partner program pages",
+      "owner": "Alliances",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "guidewire.com",
+      "category": "Technology partner directories",
+      "competitor_ref": "quantiphi.com",
+      "source_example": "Ahrefs sample partner/content link",
+      "rationale": "Industry tech partner content; relevant if FS insurance GTM prioritized.",
+      "pitch": "Co-authored AI underwriting modernization story only if FS proof exists.",
+      "asset": "Industry case study",
+      "score": {
+        "topical_relevance": 22,
+        "audience_referral_value": 16,
+        "editorial_quality": 15,
+        "indexability_page_context": 13,
+        "relationship_eligibility": 4,
+        "link_placement_quality": 4,
+        "total": 74
+      },
+      "contact_route": "Partner portal / marketing",
+      "owner": "Industry + Alliances",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "prnewswire.com",
+      "category": "Digital PR",
+      "competitor_ref": "onixnet.com",
+      "source_example": "Ahrefs sample; 66degrees already uses PR Newswire for Paradigm launch",
+      "rationale": "Wire distribution creates syndication backlinks; continue for major Paradigm\u00b0 milestones.",
+      "pitch": "Quarterly newsworthy wires: customer outcomes, Gemini Industries wins, research.",
+      "asset": "Press release + multimedia",
+      "score": {
+        "topical_relevance": 18,
+        "audience_referral_value": 12,
+        "editorial_quality": 14,
+        "indexability_page_context": 15,
+        "relationship_eligibility": 9,
+        "link_placement_quality": 3,
+        "total": 71
+      },
+      "contact_route": "Existing PR Newswire account / agency",
+      "owner": "PR",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "businesswire.com",
+      "category": "Digital PR",
+      "competitor_ref": "zencore.dev",
+      "source_example": "Ahrefs sample",
+      "rationale": "Alternate wire for major announcements; syndication footprint.",
+      "pitch": "Use for Tier-1 announcements alternating with PR Newswire.",
+      "asset": "Press release",
+      "score": {
+        "topical_relevance": 16,
+        "audience_referral_value": 12,
+        "editorial_quality": 14,
+        "indexability_page_context": 15,
+        "relationship_eligibility": 8,
+        "link_placement_quality": 3,
+        "total": 68
+      },
+      "contact_route": "Business Wire submission",
+      "owner": "PR",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "snorkel.ai",
+      "category": "AI and data publications",
+      "competitor_ref": "zencore.dev",
+      "source_example": "Ahrefs sample",
+      "rationale": "AI data-centric partner/content ecosystem.",
+      "pitch": "Co-marketing on data labeling/quality for agentic systems if partnership fits.",
+      "asset": "Joint blog",
+      "score": {
+        "topical_relevance": 20,
+        "audience_referral_value": 12,
+        "editorial_quality": 14,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 3,
+        "link_placement_quality": 3,
+        "total": 64
+      },
+      "contact_route": "Partner/marketing contact on site",
+      "owner": "Alliances",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "thestreet.com",
+      "category": "Enterprise technology publications",
+      "competitor_ref": "zencore.dev",
+      "source_example": "Ahrefs sample",
+      "rationale": "Business media placement opportunity for executive POV.",
+      "pitch": "Op-ed on modernization gap and agentic enterprise.",
+      "asset": "Op-ed",
+      "score": {
+        "topical_relevance": 18,
+        "audience_referral_value": 16,
+        "editorial_quality": 15,
+        "indexability_page_context": 13,
+        "relationship_eligibility": 4,
+        "link_placement_quality": 3,
+        "total": 69
+      },
+      "contact_route": "Editorial pitches via PR agency",
+      "owner": "PR",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "fortune.com",
+      "category": "Enterprise technology publications",
+      "competitor_ref": "egen.ai",
+      "source_example": "Ahrefs sample referrer to egen.ai",
+      "rationale": "High-authority business media; difficult but high referral/brand value.",
+      "pitch": "Data-backed commentary on enterprise AI ROI / Partner of the Year angle.",
+      "asset": "Original research snapshot",
+      "score": {
+        "topical_relevance": 22,
+        "audience_referral_value": 20,
+        "editorial_quality": 20,
+        "indexability_page_context": 14,
+        "relationship_eligibility": 3,
+        "link_placement_quality": 4,
+        "total": 83
+      },
+      "contact_route": "PR agency / Fortune contributor routes",
+      "owner": "PR",
+      "priority": "Priority 1",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "martinfowler.com",
+      "category": "Technical communities",
+      "competitor_ref": "thoughtworks.com",
+      "source_example": "Thoughtworks ecosystem authority site",
+      "rationale": "Not a realistic cold outreach for logo link; treat as content quality benchmark for technical depth.",
+      "pitch": "N/A \u2014 benchmark only",
+      "asset": "Raise technical content bar",
+      "score": {
+        "topical_relevance": 15,
+        "audience_referral_value": 10,
+        "editorial_quality": 20,
+        "indexability_page_context": 15,
+        "relationship_eligibility": 1,
+        "link_placement_quality": 2,
+        "total": 63
+      },
+      "contact_route": "N/A",
+      "owner": "Content",
+      "reject": false,
+      "note": "Benchmark; low eligibility",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "mspcompanies.us",
+      "category": "Business directories",
+      "competitor_ref": "quantiphi.com, onixnet.com",
+      "source_example": "Cloud MSP list",
+      "rationale": "Cloud partner directory listing peers.",
+      "pitch": "Ensure accurate 66degrees Google Cloud MSP/partner listing.",
+      "asset": "Directory profile",
+      "score": {
+        "topical_relevance": 16,
+        "audience_referral_value": 10,
+        "editorial_quality": 8,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 8,
+        "link_placement_quality": 3,
+        "total": 57
+      },
+      "contact_route": "Directory submission",
+      "owner": "Demand Gen",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "analyticsindiamag.com / mlds",
+      "category": "AI and data publications",
+      "competitor_ref": "quantiphi.com",
+      "source_example": "MLDS conference sponsor link",
+      "rationale": "Conference/sponsorship driven links; also NA event equivalents (Google Cloud Next, industry AI summits).",
+      "pitch": "Sponsor/speak at agentic AI and Google Cloud events with follow-up content.",
+      "asset": "Talk + landing page",
+      "score": {
+        "topical_relevance": 22,
+        "audience_referral_value": 14,
+        "editorial_quality": 14,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 6,
+        "link_placement_quality": 4,
+        "total": 72
+      },
+      "contact_route": "Event sponsorship sales pages",
+      "owner": "Events",
+      "priority": "Priority 2",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "uk.generation.org",
+      "category": "Academic / research references",
+      "competitor_ref": "datatonic.com",
+      "source_example": "Ahrefs sample",
+      "rationale": "Skills/education org link \u2014 evaluate relevance before outreach.",
+      "pitch": "Workforce AI fluency partnership if aligned.",
+      "asset": "Curriculum / case",
+      "score": {
+        "topical_relevance": 12,
+        "audience_referral_value": 8,
+        "editorial_quality": 14,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 3,
+        "link_placement_quality": 2,
+        "total": 51
+      },
+      "contact_route": "Partnership page",
+      "owner": "Alliances",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    },
+    {
+      "target": "ncsc.gov.uk",
+      "category": "Industry associations",
+      "competitor_ref": "datatonic.com",
+      "source_example": "Ahrefs sample (may be tangential)",
+      "rationale": "Government security domain \u2014 only pursue if substantively relevant; do not force.",
+      "pitch": "Only if security/governance content warrants",
+      "asset": "Security whitepaper",
+      "score": {
+        "topical_relevance": 10,
+        "audience_referral_value": 8,
+        "editorial_quality": 18,
+        "indexability_page_context": 12,
+        "relationship_eligibility": 2,
+        "link_placement_quality": 2,
+        "total": 52
+      },
+      "contact_route": "N/A unless clear fit",
+      "owner": "Security Marketing",
+      "priority": "Research further",
+      "confidence": "Sample-validated competitor referrer OR ecosystem observation \u2014 NOT full Ubersuggest gap crawl",
+      "follow_status": "Not started",
+      "follow_up_date": "2027-01-15"
+    }
+  ],
+  "content_titles": [
+    {
+      "id": 2,
+      "proposed_title": "Gemini Enterprise for Industries: From Blueprint to Production with Paradigm\u00b0OS",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "gemini enterprise",
+      "secondary_keywords": "Gemini Enterprise for Industries; agentic workflow; AI workflow transformation",
+      "search_volume": 22200,
+      "volume_notes": "Solorai US avg 22,200/mo",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "CIO / LOB VP",
+      "buyer_problem": "Buying Gemini Enterprise without a workflow architecture path",
+      "competitor_coverage": "Deloitte Gemini rollout; Quantiphi Gemini content; Datatonic Gemini FDE",
+      "existing_66degrees_page": "Launch partner insight + paradigm page section",
+      "content_gap": "Need dedicated solution/landing page for Gemini Enterprise Industries + Paradigm\u00b0OS",
+      "unique_angle": "Launch partner credibility + build-ready blueprints with ROI",
+      "format": "Solution page",
+      "word_count": "2,200\u20132,800",
+      "cta": "Request demo",
+      "internal_links": "/offerings/paradigm; /build-with-ai; industry pages",
+      "external_backlink_potential": "High \u2014 Google Cloud co-marketing",
+      "score": {
+        "search_demand": 20,
+        "ranking_opportunity": 10,
+        "commercial_intent": 18,
+        "paradigm_relevance": 20,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 9,
+        "total": 89,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 89/100 (P1): demand 20/20, rank opp 10/15, commercial 18/20, product 20/20, gap 12/15, backlink 9/10"
+    },
+    {
+      "id": 1,
+      "proposed_title": "The Modernization Gap: Why Enterprise AI Plateaus Without an Agentic Delivery Platform",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "enterprise AI transformation",
+      "secondary_keywords": "agentic modernization; modernization gap; agentic enterprise",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved \u2014 Ubersuggest required; qualitative demand HIGH (Solorai enterprise AI category)",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Awareness",
+      "target_persona": "CIO / CDAO",
+      "buyer_problem": "AI pilots stall because foundations and workflows are not modernized together",
+      "competitor_coverage": "Thoughtworks AI/works; Quantiphi agentic industrialization; Deloitte agentic POV",
+      "existing_66degrees_page": "https://www.66degrees.com/insights/why-enterprise-ai-plateaus-and-what-an-agenticos-changes",
+      "content_gap": "Expand insight into pillar page with proof, architecture, and CTA to assessment",
+      "unique_angle": "Tie Paradigm\u00b0 Data+OS+Legacy as sequenced system vs agent-count theatre",
+      "format": "Pillar page",
+      "word_count": "3,000\u20134,000",
+      "cta": "Request Paradigm\u00b0 assessment",
+      "internal_links": "/offerings/paradigm; data; mainframe; ADF",
+      "external_backlink_potential": "High \u2014 original framework attracts analyst/PR links",
+      "score": {
+        "search_demand": 16,
+        "ranking_opportunity": 12,
+        "commercial_intent": 18,
+        "paradigm_relevance": 20,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 8,
+        "total": 88,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 88/100 (P1): demand 16/20, rank opp 12/15, commercial 18/20, product 20/20, gap 14/15, backlink 8/10"
+    },
+    {
+      "id": 11,
+      "proposed_title": "Mainframe Modernization to Google Cloud with AI: Assessment to Dual-Run",
+      "pillar": "Mainframe and application modernization",
+      "primary_keyword": "mainframe modernization",
+      "secondary_keywords": "mainframe migration; legacy modernization; AI-assisted code modernization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved \u2014 Ubersuggest required; strategic white space among GCP specialists",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CIO / CTO",
+      "buyer_problem": "Mainframe exits stall on dependency complexity and risk",
+      "competitor_coverage": "Thoughtworks mainframe; Google Cloud MAT blog; EPAM migVisor; few GCP boutiques",
+      "existing_66degrees_page": "/offerings/mainframe-modernization-to-google-cloud",
+      "content_gap": "Expand into definitive SEO pillar; add comparison and risk framework",
+      "unique_angle": "Paradigm\u00b0 Legacy + Agentic Pods + Gemini code gen",
+      "format": "Pillar page",
+      "word_count": "3,500\u20134,500",
+      "cta": "Request mainframe assessment",
+      "internal_links": "paradigm; modernize-for-ai",
+      "external_backlink_potential": "Very high",
+      "score": {
+        "search_demand": 13,
+        "ranking_opportunity": 12,
+        "commercial_intent": 19,
+        "paradigm_relevance": 20,
+        "competitive_gap": 15,
+        "backlink_authority_potential": 9,
+        "total": 88,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 88/100 (P1): demand 13/20, rank opp 12/15, commercial 19/20, product 20/20, gap 15/15, backlink 9/10"
+    },
+    {
+      "id": 16,
+      "proposed_title": "Looker Migration Guide: From MicroStrategy, Cognos, Power BI and Tableau",
+      "pillar": "Analytics modernization",
+      "primary_keyword": "Looker migration",
+      "secondary_keywords": "LookML migration; legacy BI migration; analytics modernization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved \u2014 under-served SERP vs agent content; Google autocomplete confirms demand",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CDAO / BI leader",
+      "buyer_problem": "Legacy BI sprawl blocks agentic analytics",
+      "competitor_coverage": "SquareShift/other boutiques; Google BI modernization consulting; sparse SI SEO",
+      "existing_66degrees_page": "/offerings/agentic-analytics-platform-modernization; /microstrategy-to-looker MISWIRED",
+      "content_gap": "Fix MicroStrategy URL; publish definitive Looker migration pillar",
+      "unique_angle": "Paradigm\u00b0 Analytics agents + 12\u201316 week roadmap + semantic layer for agents",
+      "format": "Pillar page",
+      "word_count": "3,200\u20134,000",
+      "cta": "Request BI assessment",
+      "internal_links": "analytics offering; conversational analytics; paradigm",
+      "external_backlink_potential": "Very high",
+      "score": {
+        "search_demand": 13,
+        "ranking_opportunity": 14,
+        "commercial_intent": 18,
+        "paradigm_relevance": 19,
+        "competitive_gap": 15,
+        "backlink_authority_potential": 9,
+        "total": 88,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 88/100 (P1): demand 13/20, rank opp 14/15, commercial 18/20, product 19/20, gap 15/15, backlink 9/10"
+    },
+    {
+      "id": 3,
+      "proposed_title": "AI Readiness Assessment for the Agentic Enterprise: A Practical Scorecard",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "ai readiness assessment",
+      "secondary_keywords": "enterprise AI readiness assessment; AI readiness assessment framework",
+      "search_volume": 1900,
+      "volume_notes": "KWS Trends US 1,900; KD 44",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "CIO / Transformation lead",
+      "buyer_problem": "No shared scorecard for agentic readiness across data, workflows, governance, people",
+      "competitor_coverage": "Microsoft/PwC readiness tools dominate SERPs",
+      "existing_66degrees_page": "Agentic AI Strategy Blueprint offering (and miswired URLs)",
+      "content_gap": "Create SEO-ready assessment landing page + gated scorecard; fix miswired offering URLs",
+      "unique_angle": "Google Cloud + Paradigm\u00b0 sequenced readiness, not generic maturity quiz",
+      "format": "Checklist / gated tool",
+      "word_count": "1,800\u20132,200 + tool",
+      "cta": "Download scorecard / book Agentic Lab",
+      "internal_links": "/approach; paradigm; agentic labs (fix 404)",
+      "external_backlink_potential": "Medium-High",
+      "score": {
+        "search_demand": 17,
+        "ranking_opportunity": 12,
+        "commercial_intent": 16,
+        "paradigm_relevance": 18,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 8,
+        "total": 84,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 84/100 (P1): demand 17/20, rank opp 12/15, commercial 16/20, product 18/20, gap 13/15, backlink 8/10"
+    },
+    {
+      "id": 8,
+      "proposed_title": "BigQuery Migration Playbook: From Oracle, SQL Server, Teradata and Snowflake",
+      "pillar": "Data modernization",
+      "primary_keyword": "BigQuery migration",
+      "secondary_keywords": "data migration services; enterprise data migration services; cloud data migration services",
+      "search_volume": 1600,
+      "volume_notes": "Proxy: data migration services 1,600 (KWS); BigQuery-specific volume requires Ubersuggest",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CDAO / Cloud architect",
+      "buyer_problem": "Heterogeneous warehouse exits lack predictable automation",
+      "competitor_coverage": "Google Cloud native docs dominate; partner playbooks sparse vs AWS DMS content",
+      "existing_66degrees_page": "Data modernization offering",
+      "content_gap": "Need dedicated BigQuery migration guide ranking for commercial queries",
+      "unique_angle": "Paradigm\u00b0 Data agents + TCO business case + wave planning",
+      "format": "Technical guide",
+      "word_count": "3,000\u20134,000",
+      "cta": "Get TCO assessment",
+      "internal_links": "data offering; success stories",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 15,
+        "ranking_opportunity": 10,
+        "commercial_intent": 19,
+        "paradigm_relevance": 19,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 8,
+        "total": 84,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 84/100 (P1): demand 15/20, rank opp 10/15, commercial 19/20, product 19/20, gap 13/15, backlink 8/10"
+    },
+    {
+      "id": 7,
+      "proposed_title": "Building an AI-Ready Data Foundation on Google Cloud with Paradigm\u00b0 Data",
+      "pillar": "Data modernization",
+      "primary_keyword": "AI-ready data",
+      "secondary_keywords": "enterprise data modernization; Google Cloud data modernization; data engineering services",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved; related 'data migration services' US 1,600",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "CDAO / VP Data",
+      "buyer_problem": "Agents fail when data estates remain siloed and undocumented",
+      "competitor_coverage": "Egen lakehouse; Datatonic data foundations; Pythian data\u2192AI",
+      "existing_66degrees_page": "/offerings/agentic-data-platform-modernization",
+      "content_gap": "Fix Prism\u00b0/Paradigm\u00b0 naming; strengthen SEO cluster hub",
+      "unique_angle": "50\u201370% faster + glass-box agents + BigQuery path",
+      "format": "Pillar / solution",
+      "word_count": "2,800\u20133,500",
+      "cta": "Request data assessment",
+      "internal_links": "paradigm; BigQuery guides; industries",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 14,
+        "ranking_opportunity": 11,
+        "commercial_intent": 18,
+        "paradigm_relevance": 20,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 8,
+        "total": 83,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 83/100 (P1): demand 14/20, rank opp 11/15, commercial 18/20, product 20/20, gap 12/15, backlink 8/10"
+    },
+    {
+      "id": 32,
+      "proposed_title": "MicroStrategy to Looker Migration: Timeline, Risks and Automation",
+      "pillar": "Analytics modernization",
+      "primary_keyword": "MicroStrategy to Looker",
+      "secondary_keywords": "Looker migration; LookML migration",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved; URL exists but miswired",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "BI leader",
+      "buyer_problem": "Specific platform exit path unclear",
+      "competitor_coverage": "Niche migration vendors",
+      "existing_66degrees_page": "/microstrategy-to-looker MISWIRED to Modernize-for-AI",
+      "content_gap": "URGENT fix and publish real page",
+      "unique_angle": "Paradigm Analytics transpiler agents",
+      "format": "Solution page",
+      "word_count": "2,000\u20132,500",
+      "cta": "Request MicroStrategy assessment",
+      "internal_links": "analytics offering",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 9,
+        "ranking_opportunity": 14,
+        "commercial_intent": 18,
+        "paradigm_relevance": 19,
+        "competitive_gap": 15,
+        "backlink_authority_potential": 7,
+        "total": 82,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 82/100 (P1): demand 9/20, rank opp 14/15, commercial 18/20, product 19/20, gap 15/15, backlink 7/10"
+    },
+    {
+      "id": 5,
+      "proposed_title": "Agent Development Framework: From Pilot to Production in 12 Weeks",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "AI agent development",
+      "secondary_keywords": "enterprise AI platform; agent development framework; AI pilot to production",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CTO / Head of AI",
+      "buyer_problem": "Agent pilots create debt without architectural guardrails",
+      "competitor_coverage": "Cognizant Agent Academy; Quantiphi products; Thoughtworks Agent/works",
+      "existing_66degrees_page": "/offerings/agent-development-framework",
+      "content_gap": "Strengthen SEO title/meta, add comparison table, case proof",
+      "unique_angle": "ADF + Gemini Enterprise Agent Platform + Paradigm agents",
+      "format": "Solution page refresh",
+      "word_count": "2,400\u20133,000",
+      "cta": "Request assessment",
+      "internal_links": "paradigm; manage-and-scale-ai; lifecycle (fix)",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 12,
+        "commercial_intent": 18,
+        "paradigm_relevance": 20,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 7,
+        "total": 81,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 81/100 (P1): demand 12/20, rank opp 12/15, commercial 18/20, product 20/20, gap 12/15, backlink 7/10"
+    },
+    {
+      "id": 12,
+      "proposed_title": "AI-Assisted COBOL and Legacy Code Modernization: What Actually Works in 2027",
+      "pillar": "Mainframe and application modernization",
+      "primary_keyword": "AI-assisted code modernization",
+      "secondary_keywords": "legacy code modernization; technical debt reduction",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CTO / App owner",
+      "buyer_problem": "Hype around LLM code conversion vs enterprise dependency reality",
+      "competitor_coverage": "Google Cloud blog; Thoughtworks; EPAM",
+      "existing_66degrees_page": "Mainframe page sections",
+      "content_gap": "Need technical POV distinguishing glass-box modernization",
+      "unique_angle": "Intent extraction + dual-run validation, not blind transpile",
+      "format": "Technical guide",
+      "word_count": "2,500\u20133,200",
+      "cta": "See assessment method",
+      "internal_links": "mainframe offering; paradigm legacy",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 11,
+        "ranking_opportunity": 13,
+        "commercial_intent": 16,
+        "paradigm_relevance": 19,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 8,
+        "total": 81,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 81/100 (P1): demand 11/20, rank opp 13/15, commercial 16/20, product 19/20, gap 14/15, backlink 8/10"
+    },
+    {
+      "id": 30,
+      "proposed_title": "State of Agentic Modernization 2027: Benchmarks from Google Cloud Programs",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "agentic AI",
+      "secondary_keywords": "enterprise AI transformation; agentic modernization",
+      "search_volume": 90500,
+      "volume_notes": "Solorai US agentic ai 90,500 \u2014 use carefully (broad); report targets decision-makers via gated research",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Awareness",
+      "target_persona": "CIO / CDAO",
+      "buyer_problem": "No credible benchmark for modernization-for-agents",
+      "competitor_coverage": "Slalom research reports; Deloitte POVs",
+      "existing_66degrees_page": "None equivalent",
+      "content_gap": "Original research asset missing \u2014 major backlink/PR vehicle",
+      "unique_angle": "Partner-sourced anonymized benchmarks + Paradigm acceleration ranges",
+      "format": "Industry report",
+      "word_count": "4,000\u20136,000",
+      "cta": "Download report",
+      "internal_links": "all pillars",
+      "external_backlink_potential": "Highest",
+      "score": {
+        "search_demand": 18,
+        "ranking_opportunity": 8,
+        "commercial_intent": 14,
+        "paradigm_relevance": 18,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 10,
+        "total": 81,
+        "tier": "P1"
+      },
+      "priority_reason": "Score 81/100 (P1): demand 18/20, rank opp 8/15, commercial 14/20, product 18/20, gap 13/15, backlink 10/10"
+    },
+    {
+      "id": 9,
+      "proposed_title": "Data Migration and Modernization Services: How to Sequence for Agentic AI",
+      "pillar": "Data modernization",
+      "primary_keyword": "data migration and modernization services",
+      "secondary_keywords": "data modernization; enterprise data modernization",
+      "search_volume": 90,
+      "volume_notes": "KWS Trends 90/mo; KD 15 \u2014 easy win long-tail",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CIO / CDAO",
+      "buyer_problem": "Migration treated as lift-and-shift without AI readiness design",
+      "competitor_coverage": "Generic SI pages; few agentic sequencing narratives",
+      "existing_66degrees_page": "Data offering",
+      "content_gap": "Dedicated commercial landing targeting this head term",
+      "unique_angle": "Modernize-for-agents sequencing framework",
+      "format": "Solution page",
+      "word_count": "2,000\u20132,500",
+      "cta": "Request assessment",
+      "internal_links": "paradigm data; modernize-for-ai",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 8,
+        "ranking_opportunity": 14,
+        "commercial_intent": 18,
+        "paradigm_relevance": 19,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 6,
+        "total": 79,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 79/100 (P2): demand 8/20, rank opp 14/15, commercial 18/20, product 19/20, gap 14/15, backlink 6/10"
+    },
+    {
+      "id": 28,
+      "proposed_title": "Paradigm\u00b0 vs Traditional Systems Integrator Delivery: Speed, Risk and Proof",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "AI implementation services",
+      "secondary_keywords": "Google Cloud partner comparison; agentic delivery",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "Economic buyer",
+      "buyer_problem": "Cannot differentiate SI proposals",
+      "competitor_coverage": "Implicit vs Quantiphi/Onix/Deloitte",
+      "existing_66degrees_page": "Approach page",
+      "content_gap": "Need explicit comparison framework (ethical, evidence-based)",
+      "unique_angle": "AI-to-deliver-AI + measurable acceleration claims with methodology",
+      "format": "Comparison article",
+      "word_count": "2,000\u20132,500",
+      "cta": "Request comparative briefing",
+      "internal_links": "approach; paradigm",
+      "external_backlink_potential": "Low-Medium",
+      "score": {
+        "search_demand": 9,
+        "ranking_opportunity": 12,
+        "commercial_intent": 19,
+        "paradigm_relevance": 20,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 5,
+        "total": 79,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 79/100 (P2): demand 9/20, rank opp 12/15, commercial 19/20, product 20/20, gap 14/15, backlink 5/10"
+    },
+    {
+      "id": 6,
+      "proposed_title": "Agentic Workflow Automation in Regulated Enterprises: A Decision Framework",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "agentic workflow automation",
+      "secondary_keywords": "enterprise AI workflows; human-in-the-loop AI",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CRO / Risk + CIO",
+      "buyer_problem": "Automation without control planes fails audit",
+      "competitor_coverage": "Deloitte FS ambient agents; Cognizant agentic services",
+      "existing_66degrees_page": "Industry FS page + AgenticOS insight",
+      "content_gap": "Need decision-stage framework content",
+      "unique_angle": "Glass-box governance with Paradigm\u00b0OS",
+      "format": "Decision framework",
+      "word_count": "2,200\u20132,800",
+      "cta": "Book regulated-industry workshop",
+      "internal_links": "FS industry; paradigm OS; managed services",
+      "external_backlink_potential": "High for analyst/PR",
+      "score": {
+        "search_demand": 11,
+        "ranking_opportunity": 12,
+        "commercial_intent": 17,
+        "paradigm_relevance": 18,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 7,
+        "total": 78,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 78/100 (P2): demand 11/20, rank opp 12/15, commercial 17/20, product 18/20, gap 13/15, backlink 7/10"
+    },
+    {
+      "id": 14,
+      "proposed_title": "VMware to Google Cloud Migration: Assessment, Costing and GKE Paths",
+      "pillar": "Infrastructure modernization",
+      "primary_keyword": "VMware migration",
+      "secondary_keywords": "GKE migration; Google Cloud migration; infrastructure modernization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved; PR positions Paradigm Infrastructure capability",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "Infra VP / Cloud architect",
+      "buyer_problem": "VMware exits need defensible cost and technical mapping",
+      "competitor_coverage": "Zencore migrate; Onix; Rackspace; Google tools",
+      "existing_66degrees_page": "Limited \u2014 cloud-modernization URL miswired",
+      "content_gap": "CRITICAL: create true infrastructure modernization page; fix CMS",
+      "unique_angle": "Paradigm Infrastructure assessment tool narrative (per PR) with Google Cloud",
+      "format": "Solution page",
+      "word_count": "2,400\u20133,000",
+      "cta": "Request VMware assessment",
+      "internal_links": "modernize-for-ai; paradigm",
+      "external_backlink_potential": "Medium-High",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 11,
+        "commercial_intent": 18,
+        "paradigm_relevance": 16,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 7,
+        "total": 78,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 78/100 (P2): demand 12/20, rank opp 11/15, commercial 18/20, product 16/20, gap 14/15, backlink 7/10"
+    },
+    {
+      "id": 23,
+      "proposed_title": "Agentic AI in Financial Services: Modernize Core, Govern Agents, Prove ROI",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "ai in finance",
+      "secondary_keywords": "financial services AI; mainframe modernization banking",
+      "search_volume": 12100,
+      "volume_notes": "Solorai English markets sector term ~12,100 (ai in finance) \u2014 not US-only isolated",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "FS CIO / CRO",
+      "buyer_problem": "Regulated core systems block agentic scale",
+      "competitor_coverage": "Deloitte FS; Cognizant; Onix FSI",
+      "existing_66degrees_page": "/industry/financial-services",
+      "content_gap": "Refresh for Paradigm\u00b0 Legacy+OS; remove retail template bleed",
+      "unique_angle": "Governed agents on modernized core",
+      "format": "Industry landing refresh",
+      "word_count": "2,400\u20133,000",
+      "cta": "Request FS assessment",
+      "internal_links": "mainframe; paradigm OS; governance",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 16,
+        "ranking_opportunity": 9,
+        "commercial_intent": 18,
+        "paradigm_relevance": 17,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 8,
+        "total": 78,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 78/100 (P2): demand 16/20, rank opp 9/15, commercial 18/20, product 17/20, gap 10/15, backlink 8/10"
+    },
+    {
+      "id": 33,
+      "proposed_title": "Cognos and Power BI to Looker: Choosing a BI Exit Strategy",
+      "pillar": "Analytics modernization",
+      "primary_keyword": "legacy BI migration",
+      "secondary_keywords": "Cognos to Looker; Power BI to Looker",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CDAO",
+      "buyer_problem": "Multi-tool BI estates",
+      "competitor_coverage": "Niche vendors; Google consulting",
+      "existing_66degrees_page": "Analytics offering mentions Cognos/PowerBI/Microstrategy",
+      "content_gap": "Platform-specific supporting pages",
+      "unique_angle": "Rationalize + automate + semantic rebuild",
+      "format": "Comparison guide",
+      "word_count": "2,200\u20132,800",
+      "cta": "Get BI estate assessment",
+      "internal_links": "analytics pillar",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 9,
+        "ranking_opportunity": 13,
+        "commercial_intent": 17,
+        "paradigm_relevance": 18,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 7,
+        "total": 78,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 78/100 (P2): demand 9/20, rank opp 13/15, commercial 17/20, product 18/20, gap 14/15, backlink 7/10"
+    },
+    {
+      "id": 17,
+      "proposed_title": "LookML Semantic Layers for Agentic Analytics: Design Patterns That Scale",
+      "pillar": "Analytics modernization",
+      "primary_keyword": "LookML",
+      "secondary_keywords": "enterprise analytics modernization; conversational analytics",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "Analytics eng / CDAO",
+      "buyer_problem": "Dashboards \u2260 agent-ready metrics",
+      "competitor_coverage": "Datatonic Looker content; Google Looker docs",
+      "existing_66degrees_page": "Analytics offering; conversational analytics offering",
+      "content_gap": "Technical depth page missing",
+      "unique_angle": "Semantic layer as contract between humans and agents",
+      "format": "Technical tutorial",
+      "word_count": "2,400\u20133,000",
+      "cta": "See analytics modernization",
+      "internal_links": "analytics offering; ADF",
+      "external_backlink_potential": "High in Looker community",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 13,
+        "commercial_intent": 14,
+        "paradigm_relevance": 18,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 8,
+        "total": 77,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 77/100 (P2): demand 10/20, rank opp 13/15, commercial 14/20, product 18/20, gap 14/15, backlink 8/10"
+    },
+    {
+      "id": 4,
+      "proposed_title": "Forward-Deployed Engineering for Agentic AI: How Delivery Actually Works",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "forward deployed engineer",
+      "secondary_keywords": "forward-deployed engineering; agentic teams; AI implementation services",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CTO / VP Engineering",
+      "buyer_problem": "Confusion between staffing models and outcome delivery",
+      "competitor_coverage": "Searce forward-deployed narrative; Zencore FDE; Rackspace FDE",
+      "existing_66degrees_page": "Homepage FDE section",
+      "content_gap": "No dedicated explainable page for Agentic Teams model",
+      "unique_angle": "FDE + global experts + Paradigm Delivery Agents triad",
+      "format": "Executive POV",
+      "word_count": "1,800\u20132,200",
+      "cta": "Talk to an FDE lead",
+      "internal_links": "/approach; paradigm; careers",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 13,
+        "commercial_intent": 15,
+        "paradigm_relevance": 18,
+        "competitive_gap": 14,
+        "backlink_authority_potential": 6,
+        "total": 76,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 76/100 (P2): demand 10/20, rank opp 13/15, commercial 15/20, product 18/20, gap 14/15, backlink 6/10"
+    },
+    {
+      "id": 18,
+      "proposed_title": "Business Intelligence Modernization ROI: Rationalize Before You Migrate",
+      "pillar": "Analytics modernization",
+      "primary_keyword": "business intelligence modernization",
+      "secondary_keywords": "analytics modernization; zombie reports",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "CFO / CDAO",
+      "buyer_problem": "Migrating unused reports wastes spend",
+      "competitor_coverage": "Sparse competitor content",
+      "existing_66degrees_page": "Analytics offering Phase 1 rationalization",
+      "content_gap": "Standalone ROI/rationalization asset",
+      "unique_angle": "40% report sprawl reduction claim with methodology",
+      "format": "Whitepaper",
+      "word_count": "2,000\u20132,500",
+      "cta": "Download rationalization checklist",
+      "internal_links": "analytics offering",
+      "external_backlink_potential": "Medium-High",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 12,
+        "commercial_intent": 17,
+        "paradigm_relevance": 17,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 7,
+        "total": 76,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 76/100 (P2): demand 10/20, rank opp 12/15, commercial 17/20, product 17/20, gap 13/15, backlink 7/10"
+    },
+    {
+      "id": 29,
+      "proposed_title": "Tokenomics: Measuring Enterprise AI ROI in Compute Tokens and Job Outcomes",
+      "pillar": "Agentic operations, governance and adoption",
+      "primary_keyword": "AI ROI measurement",
+      "secondary_keywords": "Tokenomics; AI value measurement",
+      "search_volume": null,
+      "volume_notes": "Branded/framework term \u2014 create demand",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CFO / CDAO",
+      "buyer_problem": "Abstract AI ROI claims",
+      "competitor_coverage": "Few own a named measurement framework",
+      "existing_66degrees_page": "llms-full.txt Tokenomics mention only",
+      "content_gap": "Public Tokenomics explainer missing on site",
+      "unique_angle": "Proprietary measurement IP as thought leadership magnet",
+      "format": "Research / framework",
+      "word_count": "2,200\u20132,800",
+      "cta": "Get Tokenomics briefing",
+      "internal_links": "manage-and-scale; success stories",
+      "external_backlink_potential": "Very high if original data",
+      "score": {
+        "search_demand": 7,
+        "ranking_opportunity": 14,
+        "commercial_intent": 15,
+        "paradigm_relevance": 16,
+        "competitive_gap": 15,
+        "backlink_authority_potential": 9,
+        "total": 76,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 76/100 (P2): demand 7/20, rank opp 14/15, commercial 15/20, product 16/20, gap 15/15, backlink 9/10"
+    },
+    {
+      "id": 13,
+      "proposed_title": "Application Modernization Services on Google Cloud: Refactor, Replatform or Rewrite",
+      "pillar": "Mainframe and application modernization",
+      "primary_keyword": "application modernization services",
+      "secondary_keywords": "legacy application modernization; cloud modernization services",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CIO / EA",
+      "buyer_problem": "Wrong modernization path selection burns budget",
+      "competitor_coverage": "Onix migrate/modernize; SADA/Insight; EPAM",
+      "existing_66degrees_page": "Modernize-for-AI hub",
+      "content_gap": "Path-selection commercial page missing",
+      "unique_angle": "Paradigm decision engine + Google Cloud targets",
+      "format": "Comparison / decision",
+      "word_count": "2,200\u20132,800",
+      "cta": "Book path assessment",
+      "internal_links": "mainframe; cloud mod (fix); paradigm",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 10,
+        "commercial_intent": 18,
+        "paradigm_relevance": 17,
+        "competitive_gap": 11,
+        "backlink_authority_potential": 7,
+        "total": 75,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 75/100 (P2): demand 12/20, rank opp 10/15, commercial 18/20, product 17/20, gap 11/15, backlink 7/10"
+    },
+    {
+      "id": 19,
+      "proposed_title": "Enterprise AI Governance Framework for Agentic Systems on Google Cloud",
+      "pillar": "Agentic operations, governance and adoption",
+      "primary_keyword": "AI governance framework",
+      "secondary_keywords": "enterprise AI governance; enterprise AI risk management",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved; Solorai shows governance demand stronger in Europe; still needed for US enterprise buyers",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CISO / Risk / CIO",
+      "buyer_problem": "Agent sprawl without policy-as-code",
+      "competitor_coverage": "Deloitte Trustworthy AI; Slalom; Thoughtworks Agent/works",
+      "existing_66degrees_page": "Manage-and-scale-ai; media on governing agentic enterprise",
+      "content_gap": "Need formal framework page + downloadable model",
+      "unique_angle": "Human-in-the-lead + AgentOps + audit trail",
+      "format": "Framework / whitepaper",
+      "word_count": "2,800\u20133,500",
+      "cta": "Download governance framework",
+      "internal_links": "managed services; ADF; lifecycle (fix)",
+      "external_backlink_potential": "Very high",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 10,
+        "commercial_intent": 16,
+        "paradigm_relevance": 17,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 8,
+        "total": 75,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 75/100 (P2): demand 12/20, rank opp 10/15, commercial 16/20, product 17/20, gap 12/15, backlink 8/10"
+    },
+    {
+      "id": 20,
+      "proposed_title": "AI Observability and Agent Monitoring: Operating Agents After Go-Live",
+      "pillar": "Agentic operations, governance and adoption",
+      "primary_keyword": "AI observability",
+      "secondary_keywords": "AI agent monitoring; managed agentic services",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Decision",
+      "target_persona": "Head of AI Ops / SRE",
+      "buyer_problem": "Production agents drift and fail silently",
+      "competitor_coverage": "Datatonic AIOps; Rackspace operate; Grid Dynamics production",
+      "existing_66degrees_page": "/manage-and-scale-ai; ai-managed-services MISWIRED",
+      "content_gap": "Fix managed services URL; publish ops deep-dive",
+      "unique_angle": "Managed Agentic Services + Tokenomics measurement",
+      "format": "Technical guide",
+      "word_count": "2,200\u20132,800",
+      "cta": "Explore managed agentic services",
+      "internal_links": "manage-and-scale-ai; paradigm",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 11,
+        "ranking_opportunity": 13,
+        "commercial_intent": 15,
+        "paradigm_relevance": 16,
+        "competitive_gap": 13,
+        "backlink_authority_potential": 6,
+        "total": 74,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 74/100 (P2): demand 11/20, rank opp 13/15, commercial 15/20, product 16/20, gap 13/15, backlink 6/10"
+    },
+    {
+      "id": 24,
+      "proposed_title": "Retail and CPG Agentic Transformation: Personalization, Supply Chain and Gemini",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "ai in retail",
+      "secondary_keywords": "retail AI; Gemini Enterprise retail",
+      "search_volume": 4400,
+      "volume_notes": "Solorai English markets ~4,400 (ai in retail)",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "Retail CIO / CX VP",
+      "buyer_problem": "Silos block personalization agents",
+      "competitor_coverage": "Onix retail; Quantiphi; EPAM retail",
+      "existing_66degrees_page": "/industry/retail-cpg + retailer Gemini success story",
+      "content_gap": "Connect success story tightly to Paradigm\u00b0OS SEO",
+      "unique_angle": "Launch partner + measurable CX automation",
+      "format": "Industry page refresh + case cluster",
+      "word_count": "2,200\u20132,800",
+      "cta": "See retail outcomes",
+      "internal_links": "success story; paradigm; CX offering",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 14,
+        "ranking_opportunity": 10,
+        "commercial_intent": 17,
+        "paradigm_relevance": 16,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 7,
+        "total": 74,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 74/100 (P2): demand 14/20, rank opp 10/15, commercial 17/20, product 16/20, gap 10/15, backlink 7/10"
+    },
+    {
+      "id": 21,
+      "proposed_title": "Human-in-the-Loop AI: Designing Approval Chains into Agentic Workflows",
+      "pillar": "Agentic operations, governance and adoption",
+      "primary_keyword": "human-in-the-loop AI",
+      "secondary_keywords": "AI adoption framework; agentic enterprise",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "COO / Process owner",
+      "buyer_problem": "Fear of uncontrolled autonomy blocks adoption",
+      "competitor_coverage": "Slalom human-centered AI; Deloitte",
+      "existing_66degrees_page": "Brand philosophy Human in the Lead",
+      "content_gap": "Operationalize philosophy into searchable framework",
+      "unique_angle": "Paradigm living model of approvals/decision points",
+      "format": "Executive POV",
+      "word_count": "1,800\u20132,400",
+      "cta": "Book Agentic Lab",
+      "internal_links": "approach; paradigm OS; enablement",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 12,
+        "commercial_intent": 14,
+        "paradigm_relevance": 17,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 6,
+        "total": 71,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 71/100 (P2): demand 10/20, rank opp 12/15, commercial 14/20, product 17/20, gap 12/15, backlink 6/10"
+    },
+    {
+      "id": 25,
+      "proposed_title": "Healthcare Data and AI Modernization on Google Cloud",
+      "pillar": "Data modernization",
+      "primary_keyword": "ai in healthcare",
+      "secondary_keywords": "healthcare data migration; healthcare AI",
+      "search_volume": 18100,
+      "volume_notes": "Solorai English markets ~18,100 \u2014 competitive SERP",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "Healthcare CIO",
+      "buyer_problem": "Interoperability and compliance constrain AI",
+      "competitor_coverage": "Onix healthcare; Rackspace Epic; many",
+      "existing_66degrees_page": "/industry/healthcare 404 \u2014 CRITICAL GAP",
+      "content_gap": "Create healthcare industry page; site currently 404",
+      "unique_angle": "AI-ready clinical/ops data with governance",
+      "format": "Industry landing",
+      "word_count": "2,400\u20133,000",
+      "cta": "Request healthcare assessment",
+      "internal_links": "data offering; success biomedical",
+      "external_backlink_potential": "High",
+      "score": {
+        "search_demand": 15,
+        "ranking_opportunity": 7,
+        "commercial_intent": 16,
+        "paradigm_relevance": 14,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 7,
+        "total": 71,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 71/100 (P2): demand 15/20, rank opp 7/15, commercial 16/20, product 14/20, gap 12/15, backlink 7/10"
+    },
+    {
+      "id": 15,
+      "proposed_title": "Infrastructure Modernization for AI Workloads: GKE, FinOps and Automation",
+      "pillar": "Infrastructure modernization",
+      "primary_keyword": "infrastructure modernization",
+      "secondary_keywords": "infrastructure automation; cloud cost optimization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "Cloud architect / FinOps",
+      "buyer_problem": "AI workloads expose infra cost and reliability debt",
+      "competitor_coverage": "Rackspace GPU/ops; Zencore; Google Cloud docs",
+      "existing_66degrees_page": "Manage-and-scale-ai mentions",
+      "content_gap": "Need dedicated infra-for-AI content",
+      "unique_angle": "Infra as prerequisite to agent scale",
+      "format": "Technical guide",
+      "word_count": "2,000\u20132,600",
+      "cta": "Talk to cloud architects",
+      "internal_links": "infra offerings; managed services",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 11,
+        "ranking_opportunity": 11,
+        "commercial_intent": 15,
+        "paradigm_relevance": 15,
+        "competitive_gap": 12,
+        "backlink_authority_potential": 6,
+        "total": 70,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 70/100 (P2): demand 11/20, rank opp 11/15, commercial 15/20, product 15/20, gap 12/15, backlink 6/10"
+    },
+    {
+      "id": 27,
+      "proposed_title": "Supply Chain AI Agents: Forecasting, Resilience and Data Unification",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "ai in supply chain",
+      "secondary_keywords": "supply chain AI; demand forecasting agents",
+      "search_volume": 2900,
+      "volume_notes": "Solorai English markets ~2,900",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "CSCO / CIO",
+      "buyer_problem": "Tier-N visibility and brittle planning",
+      "competitor_coverage": "Industry SIs; Onix",
+      "existing_66degrees_page": "/industry/supply-chain-distribution",
+      "content_gap": "Add Paradigm\u00b0OS workflow examples",
+      "unique_angle": "Agents on unified data foundation",
+      "format": "Industry refresh",
+      "word_count": "2,000\u20132,500",
+      "cta": "See supply chain use cases",
+      "internal_links": "data; paradigm OS",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 11,
+        "commercial_intent": 16,
+        "paradigm_relevance": 15,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 6,
+        "total": 70,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 70/100 (P2): demand 12/20, rank opp 11/15, commercial 16/20, product 15/20, gap 10/15, backlink 6/10"
+    },
+    {
+      "id": 34,
+      "proposed_title": "Technical Debt Reduction with Agentic Delivery: A Portfolio Approach",
+      "pillar": "Mainframe and application modernization",
+      "primary_keyword": "technical debt reduction",
+      "secondary_keywords": "legacy modernization; application modernization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CTO",
+      "buyer_problem": "Debt backlog never clears",
+      "competitor_coverage": "EPAM; Thoughtworks",
+      "existing_66degrees_page": "Success story technical debt",
+      "content_gap": "Method page connecting debt to AI readiness",
+      "unique_angle": "Debt paydown sequenced to unlock agents",
+      "format": "Executive POV",
+      "word_count": "1,800\u20132,200",
+      "cta": "Map your debt portfolio",
+      "internal_links": "mainframe; modernize-for-ai",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 12,
+        "commercial_intent": 15,
+        "paradigm_relevance": 16,
+        "competitive_gap": 11,
+        "backlink_authority_potential": 6,
+        "total": 70,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 70/100 (P2): demand 10/20, rank opp 12/15, commercial 15/20, product 16/20, gap 11/15, backlink 6/10"
+    },
+    {
+      "id": 10,
+      "proposed_title": "Data Governance for Agentic Systems: Quality, Lineage and Access on Google Cloud",
+      "pillar": "Data modernization",
+      "primary_keyword": "data governance",
+      "secondary_keywords": "data quality; AI-ready data; data integration",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CDO / Risk",
+      "buyer_problem": "Ungoverned data becomes ungoverned agents",
+      "competitor_coverage": "Egen governance; Collibra ecosystem content",
+      "existing_66degrees_page": "Partial mentions",
+      "content_gap": "Missing governance deep-dive tied to Paradigm\u00b0",
+      "unique_angle": "Governance as fuel quality for agents",
+      "format": "Technical guide",
+      "word_count": "2,200\u20132,800",
+      "cta": "Talk to data governance lead",
+      "internal_links": "data offering; managed services",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 9,
+        "commercial_intent": 14,
+        "paradigm_relevance": 16,
+        "competitive_gap": 11,
+        "backlink_authority_potential": 7,
+        "total": 69,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 69/100 (P2): demand 12/20, rank opp 9/15, commercial 14/20, product 16/20, gap 11/15, backlink 7/10"
+    },
+    {
+      "id": 26,
+      "proposed_title": "Manufacturing Agentic Path: Predictive Maintenance and AI-Ready OT/IT Data",
+      "pillar": "Data modernization",
+      "primary_keyword": "ai in manufacturing",
+      "secondary_keywords": "predictive maintenance AI; smart factory",
+      "search_volume": 2900,
+      "volume_notes": "Solorai English markets ~2,900",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Consideration",
+      "target_persona": "COO / CIO Manufacturing",
+      "buyer_problem": "OT/IT data not AI-ready",
+      "competitor_coverage": "Onix manufacturing; Grid Dynamics",
+      "existing_66degrees_page": "/industry/manufacturing (fix retail bleed)",
+      "content_gap": "Clean template; add Paradigm Data proof",
+      "unique_angle": "Data modernization first for agentic maintenance",
+      "format": "Industry refresh",
+      "word_count": "2,000\u20132,500",
+      "cta": "Book manufacturing lab",
+      "internal_links": "data offering; paradigm",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 12,
+        "ranking_opportunity": 11,
+        "commercial_intent": 15,
+        "paradigm_relevance": 14,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 6,
+        "total": 68,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 68/100 (P2): demand 12/20, rank opp 11/15, commercial 15/20, product 14/20, gap 10/15, backlink 6/10"
+    },
+    {
+      "id": 22,
+      "proposed_title": "From AI Literacy to AI Fluency: Change Management for Agentic Adoption",
+      "pillar": "Agentic operations, governance and adoption",
+      "primary_keyword": "AI adoption framework",
+      "secondary_keywords": "AI workplace enablement; AI fluency",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Informational",
+      "funnel_stage": "Consideration",
+      "target_persona": "CHRO / CIO",
+      "buyer_problem": "Deployed systems unused",
+      "competitor_coverage": "Slalom workforce; Cognizant Agent Academy",
+      "existing_66degrees_page": "AI Workplace Enablement; media articles",
+      "content_gap": "Programmatic SEO page + curriculum outline",
+      "unique_angle": "Adoption as where ROI lives",
+      "format": "Program page",
+      "word_count": "2,000\u20132,500",
+      "cta": "Design enablement program",
+      "internal_links": "build-with-ai; manage-and-scale",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 10,
+        "ranking_opportunity": 12,
+        "commercial_intent": 13,
+        "paradigm_relevance": 15,
+        "competitive_gap": 11,
+        "backlink_authority_potential": 6,
+        "total": 67,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 67/100 (P2): demand 10/20, rank opp 12/15, commercial 13/20, product 15/20, gap 11/15, backlink 6/10"
+    },
+    {
+      "id": 35,
+      "proposed_title": "Partner Ecosystem Guide: How to Evaluate Google Cloud AI Specialists",
+      "pillar": "Agentic modernization",
+      "primary_keyword": "Google Cloud AI partner",
+      "secondary_keywords": "Google Cloud Diamond Partner; Partner of the Year",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "Procurement / CIO",
+      "buyer_problem": "Badge confusion among partners",
+      "competitor_coverage": "All peers emphasize awards",
+      "existing_66degrees_page": "/google-cloud",
+      "content_gap": "Buyer\u2019s guide positioning Diamond + competencies + Paradigm proof",
+      "unique_angle": "Outcomes and delivery system over logos alone",
+      "format": "Decision framework",
+      "word_count": "2,000\u20132,500",
+      "cta": "Compare engagement models",
+      "internal_links": "google-cloud; paradigm; awards insights",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 8,
+        "ranking_opportunity": 11,
+        "commercial_intent": 16,
+        "paradigm_relevance": 14,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 6,
+        "total": 65,
+        "tier": "P2"
+      },
+      "priority_reason": "Score 65/100 (P2): demand 8/20, rank opp 11/15, commercial 16/20, product 14/20, gap 10/15, backlink 6/10"
+    },
+    {
+      "id": 31,
+      "proposed_title": "Cloud Cost Optimization After Modernization: FinOps for AI-Ready Estates",
+      "pillar": "Infrastructure modernization",
+      "primary_keyword": "cloud cost optimization",
+      "secondary_keywords": "FinOps Google Cloud; cloud modernization",
+      "search_volume": null,
+      "volume_notes": "Volume not retrieved",
+      "seo_difficulty": "Retrieved where noted; else Data required (Ubersuggest)",
+      "search_intent": "Commercial",
+      "funnel_stage": "Decision",
+      "target_persona": "CFO / FinOps",
+      "buyer_problem": "Cloud bills spike post-migration",
+      "competitor_coverage": "Rackspace; many FinOps vendors",
+      "existing_66degrees_page": "Manage-and-scale mentions",
+      "content_gap": "Dedicated FinOps-for-AI page",
+      "unique_angle": "Tie savings proof ($10M story) to method",
+      "format": "Guide",
+      "word_count": "1,800\u20132,400",
+      "cta": "Request FinOps review",
+      "internal_links": "success stories; infra",
+      "external_backlink_potential": "Medium",
+      "score": {
+        "search_demand": 11,
+        "ranking_opportunity": 10,
+        "commercial_intent": 15,
+        "paradigm_relevance": 12,
+        "competitive_gap": 10,
+        "backlink_authority_potential": 5,
+        "total": 63,
+        "tier": "P3"
+      },
+      "priority_reason": "Score 63/100 (P3): demand 11/20, rank opp 10/15, commercial 15/20, product 12/20, gap 10/15, backlink 5/10"
+    }
+  ],
+  "site_audit_flags": [
+    "404: /agentic-labs, /industry, /paradigm, /industry/healthcare",
+    "Miswired duplicate Blueprint stub: /offerings/cloud-modernization, /offerings/agentic-ai-lifecycle-management, /offerings/ai-managed-services",
+    "Miswired: /microstrategy-to-looker serves Modernize-for-AI content",
+    "Naming conflict: Prism\u00b0 vs Paradigm\u00b0 on data modernization page",
+    "Paradigm hub tiles Data/OS/Legacy; analytics capability exists on separate page",
+    "robots.txt Disallow: / for User-agent * while allowing Googlebot \u2014 verify intentional",
+    "Industry template bleed (retail copy on FS/manufacturing)"
+  ]
+}

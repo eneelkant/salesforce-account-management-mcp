@@ -1,0 +1,656 @@
+{
+ "quantiphi.com": {
+  "dr": 70,
+  "backlinks": "21K",
+  "referring_domains": "2.5K",
+  "timestamp": "2026-12-03T12:43:35Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "nvidia.com",
+    "dr": 92,
+    "notes": "title: NeMo | Optimize, Specialize, and Govern AI Agents | NVIDIA; url: https://www.nvidia.com/en-us/ai-data-science/products/nemo/; anchor: Learn More; target: https://quantiphi.com/partners/nvidia/"
+   },
+   {
+    "domain": "mlds.analyticsindiamag.com",
+    "dr": 79,
+    "notes": "title: MLDS 2027 | Agentic AI Conference, Hyderabad & Bengaluru; url: https://mlds.analyticsindiamag.com/; anchor: Quantiphi Sponsor in 20222022 (opens in a new tab); target: https://quantiphi.com/"
+   },
+   {
+    "domain": "glassdoor.co.in",
+    "dr": 80,
+    "notes": "title: Working at Quantiphi | Glassdoor; url: https://www.glassdoor.co.in/Overview/Working-at-Quantiphi-EI_IE1143542.11,20.htm; anchor: View site; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "technopark.in",
+    "dr": 50,
+    "notes": "title: Detailed company information: Quantiphi Analytics Solutions Private Limited; url: https://technopark.in/company-details/6469; anchor: Website; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "quantiphi.wd1.myworkdayjobs.com",
+    "dr": 91,
+    "notes": "title: Search for Jobs; url: https://quantiphi.wd1.myworkdayjobs.com/Careers_at_Quantiphi; anchor: Quantiphi Privacy Policy (T&C); target: https://quantiphi.com/privacy-policy/"
+   },
+   {
+    "domain": "redoxengine.com",
+    "dr": 65,
+    "notes": "title: Platform Overview - Redox; url: https://redoxengine.com/platform-overview/; anchor: None; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "helpware.com",
+    "dr": 74,
+    "notes": "title: Top 11 artificial intelligence (AI) companies in 2026 | Helpware; url: https://helpware.com/blog/tech/top-ai-companies; anchor: For over 11 years, Quantiphi has been driving impact with GenAI pioneers, making it a; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "crunchbase.com",
+    "dr": 91,
+    "notes": "title: Quantiphi - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/quantiphi; anchor: www.quantiphi.com; target: http://www.quantiphi.com/"
+   },
+   {
+    "domain": "ivyproschool.com",
+    "dr": 14,
+    "notes": "title: Ivy Professional School | Official Blog Top 10 Data Analytics Companies in Mumbai; url: https://ivyproschool.com/blog/top-10-analytics-companies-in-mumbai-to-start-your-career/; anchor: Founded in 2013, Quantiphi specializes in leveraging advanced analytics, machine learning, and AI to; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "s-pro.io",
+    "dr": 59,
+    "notes": "title: Best Data Science Companies | Best 25 Companies For Data Scientists; url: https://s-pro.io/data-science-companies; anchor: Visit website; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "vidi-corp.com",
+    "dr": 68,
+    "notes": "title: Top 10 Data Analytics Companies in 2026 (Ranked & Reviewed); url: https://vidi-corp.com/top-10-data-analytics-consulting-services/; anchor: Website: https://quantiphi.com/; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "glassdoor.com",
+    "dr": 91,
+    "notes": "title: Working at Quantiphi | Glassdoor; url: https://www.glassdoor.com/Overview/Working-at-Quantiphi-EI_IE1143542.11,20.htm; anchor: View site; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "guidewire.com",
+    "dr": 75,
+    "notes": "title: Underwriting | Guidewire; url: https://www.guidewire.com/products/solutions/solutions-for-the-insurance-lifecycle/underwriting; anchor: Quantiphi; target: https://quantiphi.com/breaking-through-the-challenges-of-underwriting-with-ai/"
+   },
+   {
+    "domain": "builtin.com",
+    "dr": 86,
+    "notes": "title: 22 Data Analytics Companies in India to Know | Built In; url: https://builtin.com/articles/data-analytics-companies-in-india; anchor: problems. Quantiphi has offices in Mumbai, Bangalore and Trivandrum, and has been named as one of India\u2019s best workplaces in IT.; target: https://quantiphi.com/quantiphi-recognized-as-indias-best-workplaces-in-it-it-bpm-by-great-place-to-work-for-the-second-time/"
+   },
+   {
+    "domain": "cloud.google.com",
+    "dr": 100,
+    "notes": "title: Google Public Sector | Google Cloud; url: https://cloud.google.com/public-sector; anchor: Quantiphi logo; target: https://quantiphi.com/partners/google-cloud/"
+   },
+   {
+    "domain": "mspcompanies.us",
+    "dr": 26,
+    "notes": "title: Cloud MSP List 2026 with AWS, Azure and Google Cloud Partners; url: https://mspcompanies.us/cloud-msp-database; anchor: quantiphi.com; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "revenuebase.ai",
+    "dr": 53,
+    "notes": "title: Top 25 AI companies based in the United States; url: https://revenuebase.ai/companies/ai-companies/united-states; anchor: Quantiphi; target: https://quantiphi.com/"
+   },
+   {
+    "domain": "wininlifeacademy.com",
+    "dr": 9,
+    "notes": "title: Top Data Analytics Companies in India Hiring Freshers (2026 Guide) - Win in Life Academy; url: https://wininlifeacademy.com/blog/top-data-analytics-companies-in-india-hiring-freshers-2026-guide/; anchor: Career Page Link; target: https://quantiphi.com/careers/"
+   },
+   {
+    "domain": "apparo.org",
+    "dr": 44,
+    "notes": "title: 2025 ConnectivIT\u00ae Series - Apparo; url: https://apparo.org/event/2025-connectivit-series/; anchor: I Quantiphi(opens in new tab); target: https://quantiphi.com/"
+   },
+   {
+    "domain": "smartdatacollective.com",
+    "dr": 70,
+    "notes": "title: Machine Learning & AI Development Companies in 2026: Enterprise Platform Selection & Engineering Partner Shortlist; url: https://www.smartdatacollective.com/machine-learning-companies/; anchor: Quantiphi built its position as an ML engineering firm tightly aligned; target: https://quantiphi.com/"
+   }
+  ]
+ },
+ "datatonic.com": {
+  "dr": 56,
+  "backlinks": "7.5K",
+  "referring_domains": "2.0K",
+  "timestamp": "2026-12-03T12:44:12Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "uk.generation.org",
+    "dr": 74,
+    "notes": "title: Learners | Generation United Kingdom; url: https://uk.generation.org/learners/; anchor: Datatonic Logo; target: https://datatonic.com/"
+   },
+   {
+    "domain": "portable.io",
+    "dr": 50,
+    "notes": "title: Data Analytics Consulting - List of 200+ Firms (2024); url: https://portable.io/learn/data-analytics-consulting; anchor: None; target: https://montrealanalytics.com/ https://montrealanalytics.com/"
+   },
+   {
+    "domain": "datafold.com",
+    "dr": 60,
+    "notes": "title: Datafold Partners | Collaborating for Data Quality Excellence; url: https://www.datafold.com/partners/; anchor: Datatonic Datatonic Consulting Partner; target: https://datatonic.com/"
+   },
+   {
+    "domain": "winder.ai",
+    "dr": 43,
+    "notes": "title: Top MLOps Consulting Companies in 2026, Compared; url: https://winder.ai/top-mlops-consulting-companies-2026/; anchor: has spent years on one cloud and it shows: a multi-award-winning Google Cloud partnership that runs from Machine Learning Specialization Partner of the Year; target: https://datatonic.com/about/awards/"
+   },
+   {
+    "domain": "revenuebase.ai",
+    "dr": 53,
+    "notes": "title: Top 25 Deep learning consulting services Worldwide; url: https://revenuebase.ai/companies/browse/deep-learning-consulting-services; anchor: Datatonic; target: https://datatonic.com/"
+   },
+   {
+    "domain": "secloudexperts.com",
+    "dr": 16,
+    "notes": "title: Home | SE Cloud Experts; url: https://secloudexperts.com/en/; anchor: Datatonic Cloud application security and optimization; target: https://datatonic.com/"
+   },
+   {
+    "domain": "getdbt.com",
+    "dr": 82,
+    "notes": "title: Coalesce 2023 brought the dbt community together | dbt Labs; url: https://www.getdbt.com/blog/coalesce-2023-brought-the-dbt-community-together; anchor: Community Impact Partner of the Year: Datatonic; target: https://datatonic.com/"
+   },
+   {
+    "domain": "go.dev",
+    "dr": 91,
+    "notes": "title: Go Wiki: GoUsers - The Go Programming Language; url: https://go.dev/wiki/GoUsers; anchor: Syntio - github; target: https://www.syntio.net/"
+   },
+   {
+    "domain": "thectoclub.com",
+    "dr": 74,
+    "notes": "title: 20 Best Data Engineering Podcasts to Listen to in 2026; url: https://thectoclub.com/career/data-engineering-podcast/; anchor: Website; target: https://www.syntio.net/"
+   },
+   {
+    "domain": "dataconsultingfirms.com",
+    "dr": 8,
+    "notes": "title: Data Architecture Consulting Firms (2026 Evidence Ranking); url: https://dataconsultingfirms.com/data-architecture-consulting-firms; anchor: Unified Data + AI Platform\u2197; target: https://datatonic.com/services/unified-data-ai-platform/"
+   },
+   {
+    "domain": "uvik.net",
+    "dr": 62,
+    "notes": "title: AI Development Companies UK 2026 | Uvik Software; url: https://uvik.net/blog/ai-development-companies-uk/; anchor: Datatonic official website; target: https://datatonic.com/"
+   },
+   {
+    "domain": "dashaus.hr",
+    "dr": 0,
+    "notes": "title: Das Haus | Architecture & Interior Design | Zagreb; url: https://www.dashaus.hr/; anchor: None; target: https://www.syntio.net/"
+   },
+   {
+    "domain": "crunchbase.com",
+    "dr": 91,
+    "notes": "title: Datatonic - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/datatonic; anchor: datatonic.com/; target: https://datatonic.com/"
+   },
+   {
+    "domain": "newswire.ca",
+    "dr": 87,
+    "notes": "title: AI Didn't Break the Workforce. Bad Implementation Did.; url: https://www.newswire.ca/news-releases/ai-didn-t-break-the-workforce-bad-implementation-did--847939646.html; anchor: Datatonic; target: https://edge.prnewswire.com/c/link/?t=0&l=en&o=4616416-1&h=359461955&u=https://datatonic.com/?utm_source=Press%20Release&utm_medium=Wire&utm_campaign=JOTO%20PR&a=Datatonic"
+   },
+   {
+    "domain": "cloud.google.com",
+    "dr": 100,
+    "notes": "title: Sky Case Study | Google Cloud; url: https://cloud.google.com/customers/sky-uk; anchor: To do that, Sky worked with Google Cloud partner Datatonic to create a solution on Google Cloud . By landing; target: https://datatonic.com/"
+   },
+   {
+    "domain": "builtin.com",
+    "dr": 86,
+    "notes": "title: 20 Top Companies in Geneva | Built In; url: https://builtin.com/articles/geneva-companies; anchor: Datatonic is a software and technology consulting firm that focuses on; target: https://datatonic.com/"
+   },
+   {
+    "domain": "ncsc.gov.uk",
+    "dr": 90,
+    "notes": "title: Machine learning principles | Part 2: Secure development | 2.3 Manage the full life cycle of models and datasets | National Cyber Security Centre; url: https://www.ncsc.gov.uk/collection/machine-learning-principles/secure-development/manage-life-cycle; anchor: The data from a Model Card and a Data Card is complementary . Whilst the former contains information about the model, the; target: https://datatonic.com/insights/responsible-ai-data-model-cards/"
+   },
+   {
+    "domain": "apply.workable.com",
+    "dr": 90,
+    "notes": "title: Montreal Analytics - Current Openings; url: https://apply.workable.com/montrealanalytics/; anchor: View website; target: "
+   },
+   {
+    "domain": "towardsdatascience.com",
+    "dr": 88,
+    "notes": "title: Understand and Compare Cloud Functions vs Cloud Run | Towards Data Science; url: https://towardsdatascience.com/understand-and-compare-cloud-functions-vs-cloud-run-5afc2beb2fb/; anchor: [2] https://datatonic.com/insights/cloud-functions-cloud-run-model-serving/; target: https://datatonic.com/insights/cloud-functions-cloud-run-model-serving/"
+   },
+   {
+    "domain": "pitchbook.com",
+    "dr": 84,
+    "notes": "title: Montreal Analytics 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook; url: https://pitchbook.com/profiles/company/731905-93; anchor: www.montrealanalytics.com; target: https://www.datatonic.com/"
+   }
+  ]
+ },
+ "onixnet.com": {
+  "dr": 55,
+  "backlinks": "11K",
+  "referring_domains": "2.5K",
+  "timestamp": "2026-12-03T12:44:47Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "online.maryville.edu",
+    "dr": 79,
+    "notes": "title: AI vs. Human Intelligence | Maryville Online; url: https://online.maryville.edu/blog/ai-vs-human-intelligence/; anchor: pinpoint accuracy. For example, in fields like healthcare and finance, AI-powered systems can analyze medical imagesExternal link:open_in_new , detect fraudulent activities, and even predict market trends with; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+   },
+   {
+    "domain": "cloud.google.com",
+    "dr": 100,
+    "notes": "title: Hybrid And Multicloud Application Platform | Google Cloud; url: https://cloud.google.com/solutions/hybrid-and-multicloud-application-platform; anchor: Onix; target: https://www.onixnet.com/"
+   },
+   {
+    "domain": "cmswire.com",
+    "dr": 84,
+    "notes": "title: What Is a Call Center? Types, Tech and Metrics for 2026; url: https://www.cmswire.com/customer-experience/what-is-a-call-center-a-detailed-guide/; anchor: Ramnish Singh, SVP of solutions engineering at Onix , a cloud and AI solutions provider, explained that CCAI; target: https://www.onixnet.com/"
+   },
+   {
+    "domain": "apu.apus.edu",
+    "dr": 75,
+    "notes": "title: Artificial Intelligence and Machine Learning in Healthcare | American Public University (APU); url: https://www.apu.apus.edu/area-of-study/nursing-and-health-sciences/resources/artificial-intelligence-and-machine-learning-in-healthcare/; anchor: healthcare helps to improve patient data, patient experience, and outcomes. According to Onix , data from a Harvard University study estimates that:; target: https://www.onixnet.com/blog/how-ai-technology-is-poised-to-make-healthcare-more-affordable/"
+   },
+   {
+    "domain": "mspcompanies.us",
+    "dr": 26,
+    "notes": "title: Cloud MSP List 2026 with AWS, Azure and Google Cloud Partners; url: https://mspcompanies.us/cloud-msp-database; anchor: onixnet.com; target: https://onixnet.com/"
+   },
+   {
+    "domain": "brandfetch.com",
+    "dr": 73,
+    "notes": "title: Onix Logo & Brand Assets (SVG, PNG and vector) - Brandfetch; url: https://brandfetch.com/onixnet.com; anchor: onixnet.com; target: https://onixnet.com/"
+   },
+   {
+    "domain": "builtinpune.in",
+    "dr": 6,
+    "notes": "title: Onix Pune Office: Careers, Perks + Culture | Built In Pune; url: https://builtinpune.in/company/onix; anchor: View Website; target: http://www.onixnet.com/"
+   },
+   {
+    "domain": "revenuebase.ai",
+    "dr": 53,
+    "notes": "title: Top 25 Cloud application development companies Worldwide; url: https://revenuebase.ai/companies/browse/cloud-application-development-companies; anchor: ONIX; target: https://onixnet.com/"
+   },
+   {
+    "domain": "dataversity.net",
+    "dr": 79,
+    "notes": "title: Data Analytics Platforms: Features and Benefits - Dataversity; url: https://www.dataversity.net/articles/data-analytics-platforms-features-and-benefits/; anchor: using prescriptive analytics platforms are numerous. They empower decision-makers with real-time insights that drive more informed choices. By simulating different scenarios and; target: https://www.onixnet.com/blog/unlocking-business-potential-the-power-of-real-time-data-analytics-and-modernization/"
+   },
+   {
+    "domain": "tamtam.ai",
+    "dr": 15,
+    "notes": "title: The 36 largest managed service providers in New Jersey (2026 list); url: https://www.tamtam.ai/l/managed-service-providers-new-jersey; anchor: Onix onixnet.com; target: https://www.onixnet.com/"
+   },
+   {
+    "domain": "seeklogo.com",
+    "dr": 67,
+    "notes": "title: Onix Logo PNG Vector (PDF) Free Download; url: https://seeklogo.com/vector-logo/434368/onix; anchor: onixnet.com; target: https://www.onixnet.com/"
+   },
+   {
+    "domain": "gomotionapp.com",
+    "dr": 82,
+    "notes": "title: SwimNKB - Toward Excellence; url: https://www.gomotionapp.com/canmac/__eventform__/95064_Psych.htm?team=canmac; anchor: None; target: http://www.onixnet.com/"
+   },
+   {
+    "domain": "appsresellers.net",
+    "dr": 5,
+    "notes": "title: Find a Google Workspace Reseller; url: https://www.appsresellers.net/; anchor: www.onixnet.com; target: http://www.onixnet.com/"
+   },
+   {
+    "domain": "conferenceparties.com",
+    "dr": 59,
+    "notes": "title: Google Cloud Next 26 Parties \u2013 Unofficial List of Google Cloud Next 26 Conference & Vendor Parties; url: https://conferenceparties.com/next26/; anchor: Bollywood Nights Live:Onix's Google Cloud Next After PartyRequest an Invite; target: https://www.onixnet.com/google-next-26-after-party/"
+   },
+   {
+    "domain": "ultralytics.com",
+    "dr": 77,
+    "notes": "title: 10 principais benef\u00edcios da IA na sa\u00fade | Ultralytics; url: https://www.ultralytics.com/pt/blog/top-10-benefits-of-artificial-intelligence-in-healthcare; anchor: Um bom exemplo \u00e9 a utiliza\u00e7\u00e3o de aprendizagem autom\u00e1tica para analisar imagens de resson\u00e2ncia magn\u00e9tica de tumores cerebrais . Os m\u00e9todos tradicionais podem demorar at\u00e9 40 minutos a; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+   },
+   {
+    "domain": "prnewswire.com",
+    "dr": 92,
+    "notes": "title: Onix Deepens Strategic Collaboration with Google Cloud to Help Accelerate Enterprise-Scale Cloud, Data, and Agentic AI Transformation; url: https://www.prnewswire.com/news-releases/onix-deepens-strategic-collaboration-with-google-cloud-to-help-accelerate-enterprise-scale-cloud-data-and-agentic-ai-transformation-302734706.html; anchor: Onix is a pioneer in cloud, data, and AI-driven solutions, delivering; target: https://edge.prnewswire.com/c/link/?t=0&l=en&o=4657676-1&h=1228664376&u=http://www.onixnet.com./&a=Onix"
+   },
+   {
+    "domain": "adamfard.com",
+    "dr": 58,
+    "notes": "title: How AI Healthcare Startups are Redefining Medical Innovation; url: https://adamfard.com/blog/ai-healthcare-startups; anchor: medical imaging, with advanced algorithms providing more precise and rapid analysis of images , aiding early cancer detection while decreasing reliance on radiologists; target: https://www.onixnet.com/blog/how-ai-powered-medical-imaging-is-transforming-healthcare/"
+   },
+   {
+    "domain": "fluence.ai",
+    "dr": 50,
+    "notes": "title: 13 Most Common Cloud Migration Challenges (& Solutions) - Fluence Cloud; url: https://fluence.ai/blog/common-cloud-migration-challenges-solutions/; anchor: In 2026, 38% of enterprises waste over 30% of their cloud spending related to cloud migration. These numbers show that even with; target: https://www.onixnet.com/blog/overrunning-your-cloud-migration-costs-heres-how-to-mitigate-them/"
+   },
+   {
+    "domain": "moderndata101.substack.com",
+    "dr": 94,
+    "notes": "title: Context Decoded: 10 Meanings of Context in AI; url: https://moderndata101.substack.com/p/10-meanings-of-context-in-ai; anchor: Onix, The semantic layer is not enough; target: https://www.onixnet.com/blog/the-semantic-layer-is-not-enough/"
+   },
+   {
+    "domain": "crunchbase.com",
+    "dr": 91,
+    "notes": "title: Onix - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/onix; anchor: www.onixnet.com/; target: https://www.onixnet.com/"
+   }
+  ]
+ },
+ "thoughtworks.com": {
+  "dr": 84,
+  "backlinks": "262K",
+  "referring_domains": "19K",
+  "timestamp": "2026-12-03T12:45:23Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "en.wikipedia.org",
+    "dr": 97,
+    "notes": "title: Python (programming language); url: https://en.wikipedia.org/wiki/Python_(programming_language); anchor: Ramalho, Luciano (May 2022). Fluent Python . O'Reilly Media. ISBN; target: https://www.thoughtworks.com/insights/books/fluent-python-2nd-edition"
+   },
+   {
+    "domain": "martinfowler.com",
+    "dr": 89,
+    "notes": "title: What Is Code?; url: https://martinfowler.com/articles/what-is-code.html; anchor: Home; target: https://thoughtworks.com/"
+   },
+   {
+    "domain": "k6.io",
+    "dr": 77,
+    "notes": "title: Load testing for engineering teams | Grafana k6; url: https://k6.io/; anchor: None; target: https://www.thoughtworks.com/radar/tools/k6"
+   },
+   {
+    "domain": "typesense.org",
+    "dr": 74,
+    "notes": "title: Typesense | Open Source Alternative to Algolia + Pinecone; url: https://typesense.org/; anchor: Typesense on ThoughtWorks Technology Radar; target: https://www.thoughtworks.com/en-us/radar/tools?blipid=202203031"
+   },
+   {
+    "domain": "react-hook-form.com",
+    "dr": 77,
+    "notes": "title: React Hook Form - Performant React Form Validation Library; url: https://react-hook-form.com/; anchor: Featured in the Thoughtworks Technology Radar under Languages & Frameworks, adopted since 2025.; target: https://www.thoughtworks.com/en-au/radar/languages-and-frameworks/react-hook-form"
+   },
+   {
+    "domain": "locust.io",
+    "dr": 76,
+    "notes": "title: Locust - A modern load testing framework; url: https://locust.io/; anchor: None; target: https://www.thoughtworks.com/radar/tools/locust"
+   },
+   {
+    "domain": "inventwithpython.com",
+    "dr": 67,
+    "notes": "title: The Big Book of Small Python Projects - Invent with Python; url: https://inventwithpython.com/bigbookpython/; anchor: \u2014 Luciano Ramalho , Technical Principal at ThoughtWorks and author of Fluent Python; target: https://www.thoughtworks.com/profiles/l/luciano-ramalho"
+   },
+   {
+    "domain": "micro-frontends.org",
+    "dr": 71,
+    "notes": "title: Micro\u2006Frontends - extending the microservice idea to frontend development; url: https://micro-frontends.org/; anchor: The termMicro Frontendsfirst came up in ThoughtWorks Technology Radar at the end of 2016. It extends the concepts of; target: https://www.thoughtworks.com/radar/techniques/micro-frontends"
+   },
+   {
+    "domain": "refactoring.com",
+    "dr": 73,
+    "notes": "title: Refactoring; url: https://refactoring.com/; anchor: Engineering; target: https://www.thoughtworks.com/engineering"
+   },
+   {
+    "domain": "ibm.com",
+    "dr": 93,
+    "notes": "title: What Is a Data Product? | IBM; url: https://www.ibm.com/think/topics/data-product; anchor: The concept of data products gained prominence in 2019 when Zhamak Dehghani , a director of technology for IT consultancy firm ThoughtWorks,; target: https://www.thoughtworks.com/en-us/profiles/z/zhamak-dehghani"
+   },
+   {
+    "domain": "builtin.com",
+    "dr": 86,
+    "notes": "title: 26 IT Companies in India to Know | Built In; url: https://builtin.com/articles/top-it-companies-in-india; anchor: What they do:American IT consulting firm Thoughtworks works with companies across a range of industries, including healthcare; target: https://www.thoughtworks.com/"
+   },
+   {
+    "domain": "newsletter.pragmaticengineer.com",
+    "dr": 80,
+    "notes": "title: What are Forward Deployed Engineers, and why are they so in demand?; url: https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers; anchor: evals; target: https://www.thoughtworks.com/en-us/insights/decoder/a/ai-evals"
+   },
+   {
+    "domain": "ng.ant.design",
+    "dr": 80,
+    "notes": "title: NG-ZORRO - Angular UI component library; url: https://ng.ant.design/; anchor: ThoughtWorks; target: https://www.thoughtworks.com/"
+   },
+   {
+    "domain": "getunleash.io",
+    "dr": 74,
+    "notes": "title: Enterprise Feature Management Platform with an Open Source Core | Unleash; url: https://www.getunleash.io/; anchor: Recognized by industry analysts Thoughtworks Technology Radar; target: https://www.thoughtworks.com/radar/tools/unleash"
+   },
+   {
+    "domain": "configcat.com",
+    "dr": 68,
+    "notes": "title: ConfigCat - Feature Flag Service for Teams; url: https://configcat.com/; anchor: - ThoughtWorks Technology Radar; target: https://assets.thoughtworks.com/assets/technology-radar-vol-22-en.pdf"
+   },
+   {
+    "domain": "continuousdelivery.com",
+    "dr": 72,
+    "notes": "title: What is Continuous Delivery? - Continuous Delivery; url: https://continuousdelivery.com/; anchor: Techniques such as A/B testing enable us to take a hypothesis-driven approach to product development whereby we can test ideas with users before building out; target: https://www.thoughtworks.com/insights/blog/how-implement-hypothesis-driven-development"
+   },
+   {
+    "domain": "nx.dev",
+    "dr": 78,
+    "notes": "title: What is Micro Frontend Architecture? | Nx; url: https://nx.dev/docs/kb/micro-frontend-architecture; anchor: Micro frontend anarchy is a setup that mixes competing technologies, such as Angular; target: https://www.thoughtworks.com/en-ca/radar/techniques/micro-frontend-anarchy"
+   },
+   {
+    "domain": "testomat.io",
+    "dr": 54,
+    "notes": "title: SDET Full Form: What Is an SDET and What Do They Do?; url: https://testomat.io/blog/what-is-sdet-software-development-engineer-in-test-explained/; anchor: UI, Playwright has become the community-recommended default for new projects. ThoughtWorks Technology Radar volumes since 2024 list Playwright in the Adopt ring and; target: https://www.thoughtworks.com/radar"
+   },
+   {
+    "domain": "gocd.org",
+    "dr": 70,
+    "notes": "title: Open Source Continuous Delivery and Release Automation Server | GoCD; url: https://www.gocd.org/index.html; anchor: GoCD is an open-source project, sponsored by Thoughtworks Inc. under the Apache License, Version 2.0; target: https://www.thoughtworks.com/"
+   },
+   {
+    "domain": "leewayhertz.com",
+    "dr": 72,
+    "notes": "title: Custom software development: Types, process and benefits; url: https://www.leewayhertz.com/what-is-custom-software-development/; anchor: Thoughtworks\u2019 2026 analysis of AI and software delivery [ 1 ] emphasizes the role of AI in system modernization, quality; target: https://www.thoughtworks.com/en-in/insights/looking-glass/looking-glass-2026/AI-and-software-delivery"
+   }
+  ]
+ },
+ "egen.ai": {
+  "dr": 63,
+  "backlinks": "26K",
+  "referring_domains": "4.9K",
+  "timestamp": "2026-12-03T12:45:58Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "en.wikipedia.org",
+    "dr": 97,
+    "notes": "title: Memphis, Tennessee; url: https://en.wikipedia.org/wiki/Memphis,_Tennessee; anchor: Baolin Liu, SpringML (February 2019). \"Partnership with City of Memphis to Improve City Services\" .SpringML.com. Archived from the original on February 3, 2022; target: https://www.springml.com/blog/partnership-with-city-of-memphis-to-improve-city-services/"
+   },
+   {
+    "domain": "scalingup.com",
+    "dr": 70,
+    "notes": "title: Scaling Up Performance Platform -- Growing Leaders and Companies; url: https://scalingup.com/; anchor: Technology powered by Egen; target: https://egen.solutions/"
+   },
+   {
+    "domain": "cloud.google.com",
+    "dr": 100,
+    "notes": "title: EdTech solutions | Google Cloud; url: https://cloud.google.com/edu/edtech; anchor: SpringML; target: https://www.springml.com/google-cloud/"
+   },
+   {
+    "domain": "portable.io",
+    "dr": 50,
+    "notes": "title: Data Analytics Consulting - List of 200+ Firms (2024); url: https://portable.io/learn/data-analytics-consulting; anchor: None; target: https://springml.com/ https://springml.com/"
+   },
+   {
+    "domain": "revenuebase.ai",
+    "dr": 53,
+    "notes": "title: Top 25 Cloud engineering services Worldwide; url: https://revenuebase.ai/companies/browse/cloud-engineering-services; anchor: EGEN; target: https://egen.ai/"
+   },
+   {
+    "domain": "inven.ai",
+    "dr": 50,
+    "notes": "title: Inven 2026; url: https://www.inven.ai/company-lists/top-23-artificial-intelligence-companies-in-illinois; anchor: SpringML, Inc.; target: https://springml.com/"
+   },
+   {
+    "domain": "jobs.lever.co",
+    "dr": 91,
+    "notes": "title: Egen; url: https://jobs.lever.co/egen; anchor: Egen Home Page; target: https://egen.ai/"
+   },
+   {
+    "domain": "recognize.com",
+    "dr": 43,
+    "notes": "title: SpringML announces merger with Egen - Recognize; url: https://recognize.com/springml-announces-merger-with-egen-establishing-a-powerful-technology-services-company-unleashing-the-power-of-data-and-ai/; anchor: SpringML brand at Booth #430 . For more information visit www.egen.solutions.; target: https://egen.solutions/"
+   },
+   {
+    "domain": "obsium.io",
+    "dr": 10,
+    "notes": "title: 10 Google Cloud Consulting Companies Compared | Obsium; url: https://obsium.io/blog/top-google-cloud-consulting-companies/; anchor: Egen: cloud services . Website screenshot, November 2026.; target: https://egen.ai/capabilities/cloud/"
+   },
+   {
+    "domain": "greatplacetowork.com",
+    "dr": 86,
+    "notes": "title: Working at Egen Solutions, Inc. | Great Place To Work\u00ae; url: https://www.greatplacetowork.com/certified-company/7007189; anchor: Visit Their Website; target: https://egen.solutions/"
+   },
+   {
+    "domain": "tamtam.ai",
+    "dr": 15,
+    "notes": "title: Top 100 IT Services and IT Consulting companies in Illinois (2026 list); url: https://www.tamtam.ai/l/it-services-and-it-consulting-companies-illinois; anchor: Egen egen.ai; target: https://egen.ai/"
+   },
+   {
+    "domain": "crunchbase.com",
+    "dr": 91,
+    "notes": "title: SpringML - Crunchbase Company Profile & Funding; url: https://www.crunchbase.com/organization/springml; anchor: www.springml.com; target: http://www.springml.com/"
+   },
+   {
+    "domain": "builtin.com",
+    "dr": 86,
+    "notes": "title: Egen Jobs + Careers | Built In; url: https://builtin.com/company/egen/jobs; anchor: View Website; target: https://egen.solutions/"
+   },
+   {
+    "domain": "haystackapp.io",
+    "dr": 35,
+    "notes": "title: Egen Careers: 22 Open Jobs (Nov 2026) | Haystack; url: https://haystackapp.io/companies/egen; anchor: egen.ai; target: https://egen.ai/"
+   },
+   {
+    "domain": "habr.com",
+    "dr": 88,
+    "notes": "title: \u0417\u043d\u0430\u043a\u043e\u043c\u0441\u0442\u0432\u043e \u0441 ConcourseCI / \u0425\u0430\u0431\u0440; url: https://habr.com/ru/articles/347186/; anchor: \u0421\u0430\u0439\u0442 \u0441 \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0439 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u0430\u0446\u0438\u0435\u0439; target: https://concoursetutorial.com/"
+   },
+   {
+    "domain": "gtmnow.com",
+    "dr": 76,
+    "notes": "title: Best 150+ Sales Tools: The Complete List for 2023 (Updated) - GTMnow; url: https://gtmnow.com/sales-tools/; anchor: SpringML; target: http://www.springml.com/"
+   },
+   {
+    "domain": "fortune.com",
+    "dr": 92,
+    "notes": "title: Egen Solutions Company Profile, Stock Price, News, Rankings | Fortune; url: https://fortune.com/company/egen-solutions/; anchor: None; target: https://egen.solutions/ https://egen.solutions/"
+   },
+   {
+    "domain": "events.govtech.com",
+    "dr": 85,
+    "notes": "title: Massachusetts Digital Government Summit 2025; url: https://events.govtech.com/Massachusetts-Digital-Government-Summit-2025; anchor: Egen Patron Plus Sponsor; target: https://egen.ai/"
+   },
+   {
+    "domain": "agentjesse.ai",
+    "dr": 11,
+    "notes": "title: Google Cloud Next 2027 Companies & Sponsors | Agent Jesse; url: https://agentjesse.ai/lists/google-cloud-next-2027-companies; anchor: Egen; target: https://egen.ai/"
+   },
+   {
+    "domain": "devopedia.org",
+    "dr": 68,
+    "notes": "title: OHIF Viewer; url: https://devopedia.org/ohif-viewer; anchor: SpringML. 2020. \"SpringML\u2019s Managed OHIF DICOM Viewer.\" Press release, SpringML, October 13. Updated 2022-07-28. Accessed 2023-03-02.; target: https://www.springml.com/press/managed-ohif-dicom-viewer/"
+   }
+  ]
+ },
+ "zencore.dev": {
+  "dr": 28,
+  "backlinks": "2.5K",
+  "referring_domains": "1.1K",
+  "timestamp": "2026-12-03T12:46:33Z",
+  "n_samples": 20,
+  "sample_referrers": [
+   {
+    "domain": "cloud.google.com",
+    "dr": 100,
+    "notes": "title: Building streaming data pipelines on Google Cloud | Google Cloud Blog; url: https://cloud.google.com/blog/products/data-analytics/building-streaming-data-pipelines; anchor: I'd like to thank my co-author Graham Polley from Zencore for his contributions to this post - find him on; target: https://zencore.dev/"
+   },
+   {
+    "domain": "conferenceparties.com",
+    "dr": 59,
+    "notes": "title: Google Cloud Next 26 Parties \u2013 Unofficial List of Google Cloud Next 26 Conference & Vendor Parties; url: https://conferenceparties.com/next26/; anchor: Our Exclusive Party!Request an Invite; target: https://zencore.dev/google-cloud-next-hh"
+   },
+   {
+    "domain": "revenuebase.ai",
+    "dr": 53,
+    "notes": "title: Top 25 Cloud consulting service providers based in San Francisco, United States; url: https://revenuebase.ai/companies/cloud-consulting-service-providers/united-states/san-francisco; anchor: Zencore; target: https://zencore.dev/"
+   },
+   {
+    "domain": "superstepcapital.com",
+    "dr": 10,
+    "notes": "title: Investments | Superstep Capital; url: https://www.superstepcapital.com/investments; anchor: Data & AI; target: https://zencore.dev/"
+   },
+   {
+    "domain": "bengaddis.com",
+    "dr": 6,
+    "notes": "title: Ben Gaddis | Speaker, author and investor; url: https://www.bengaddis.com/; anchor: Superstep Capital Invests in Zencore to Build the Leading Independent Google Cloud AI Services Platform; target: https://zencore.dev/in-the-news/superstep-pr-2026"
+   },
+   {
+    "domain": "remoterocketship.com",
+    "dr": 54,
+    "notes": "title: Remote Implementation Manager Jobs in the UK; url: https://www.remoterocketship.com/gb/jobs/implementation-manager/; anchor: Website LinkedIn All Job Openings; target: https://zencore.dev/"
+   },
+   {
+    "domain": "obsium.io",
+    "dr": 10,
+    "notes": "title: 10 Google Cloud Consulting Companies Compared | Obsium; url: https://obsium.io/blog/top-google-cloud-consulting-companies/; anchor: Zencore: cloud native infrastructure . Website screenshot, November 2026.; target: https://zencore.dev/solutions/cloud-native-infrastructure/"
+   },
+   {
+    "domain": "cloudonair.withgoogle.com",
+    "dr": 91,
+    "notes": "title: Menu - Google Cloud Summit DACH 2026; url: https://cloudonair.withgoogle.com/events/google-cloud-summit-dach-2026; anchor: Learn more; target: https://zencore.dev/google-cloud-summit"
+   },
+   {
+    "domain": "jobs.lever.co",
+    "dr": 91,
+    "notes": "title: Zencore - Principal Architect, AI/ML; url: https://jobs.lever.co/zencore/a1ce6e43-e5f6-42fb-a2b6-790ebad7913d/apply; anchor: Zencore Home Page; target: http://zencore.dev/"
+   },
+   {
+    "domain": "businesswire.com",
+    "dr": 92,
+    "notes": "title: Superstep Capital Invests in Zencore to Build the Leading Independent Google Cloud AI Services Platform; url: https://www.businesswire.com/news/home/20260825789094/en/Superstep-Capital-Invests-in-Zencore-to-Build-the-Leading-Independent-Google-Cloud-AI-Services-Platform; anchor: Zencore Logo; target: https://zencore.dev/"
+   },
+   {
+    "domain": "digitalogy.co",
+    "dr": 27,
+    "notes": "title: Clients Testimonials - Digitalogy; url: https://www.digitalogy.co/clients; anchor: zencore; target: https://zencore.dev/"
+   },
+   {
+    "domain": "cloudpartnerfinder.com",
+    "dr": 0,
+    "notes": "title: GCP Partner Finder | Google Cloud Consulting Partners; url: https://cloudpartnerfinder.com/gcp-partners/; anchor: WebsiteVisit for Zencore (opens in new tab); target: https://zencore.dev/"
+   },
+   {
+    "domain": "builtin.com",
+    "dr": 86,
+    "notes": "title: Zencore Careers, Perks + Culture | Built In; url: https://builtin.com/company/zencore; anchor: View Website; target: https://zencore.dev/"
+   },
+   {
+    "domain": "prjctrmentor.com",
+    "dr": 35,
+    "notes": "title: \u0417\u043d\u0430\u0439\u0434\u0438 \u0441\u0432\u043e\u0433\u043e \u043c\u0435\u043d\u0442\u043e\u0440\u0430 \u0437 Tech; url: https://www.prjctrmentor.com/mentors/dev-data-science; anchor: Senior Cloud Architect \u0443 Zencore; target: https://zencore.dev/"
+   },
+   {
+    "domain": "trulyremote.co",
+    "dr": 21,
+    "notes": "title: Remote jobs at Zencore - Truly Remote; url: https://trulyremote.co/company/zencore; anchor: Company Website; target: https://zencore.dev/"
+   },
+   {
+    "domain": "me.sh",
+    "dr": 66,
+    "notes": "title: Brett DiDonato - LinkedIn, Twitter; url: https://me.sh/profile/brett-didonato; anchor: ecosystem. 2; target: https://zencore.dev/solutions/ml-ai/"
+   },
+   {
+    "domain": "foresite.com",
+    "dr": 53,
+    "notes": "title: Survive & Thrive at Google Cloud Next 2026; url: https://foresite.com/blog/survive-thrive-at-google-cloud-next-2026; anchor: RSVP Now \u2192; target: https://zencore.dev/google-cloud-next-hh"
+   },
+   {
+    "domain": "aiagencysearch.com",
+    "dr": 13,
+    "notes": "title: San Francisco AI Agencies | Compare AI Firms by Service; url: https://aiagencysearch.com/ai-agencies/san-francisco; anchor: Zencore San Francisco, United States; target: https://zencore.dev/"
+   },
+   {
+    "domain": "snorkel.ai",
+    "dr": 72,
+    "notes": "title: How to scale chatbot development with Google Dialogflow and Snorkel Flow | Snorkel AI; url: https://snorkel.ai/blog/how-to-scale-chatbot-development-with-google-dialogflow-and-snorkel-flow/; anchor: sophisticated, AI-driven solutions. To learn more, set up a free consultation .; target: https://zencore.dev/start/"
+   },
+   {
+    "domain": "thestreet.com",
+    "dr": 87,
+    "notes": "title: The next phase of AI spending is already underway - TheStreet; url: https://www.thestreet.com/investing/the-next-phase-of-ai-spending-is-already-underway; anchor: Tesseyre told TheStreet. Tesseyre is the CTO and co-founder of Zencore , a Google Cloud Premier Partner founded by former Google; target: https://www.zencore.dev/"
+   }
+  ]
+ }
+}
